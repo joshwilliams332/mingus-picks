@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T17:42:16.186528+00:00",
+ "checked": "2026-11-28T20:50:17.533045+00:00",
  "today": "2026-11-28",
  "odds_key": true,
  "lock": {
@@ -14,9 +14,7 @@
  },
  "results": {
   "day": "2026-11-27",
-  "state": "done",
-  "new": true,
-  "record": "2-0 (+1.8u)"
+  "state": "done"
  },
  "sunday": {
   "early": {
