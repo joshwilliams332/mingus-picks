@@ -1,11 +1,11 @@
 {
- "checked": "2026-11-29T01:19:55.192391+00:00",
- "today": "2026-11-28",
+ "checked": "2026-11-29T07:15:06.240295+00:00",
+ "today": "2026-11-29",
  "odds_key": true,
  "lock": {
-  "day": "2026-11-28",
-  "state": "no-games",
-  "why": "no night games on Sat 11/28"
+  "day": "2026-11-29",
+  "state": "locked",
+  "why": "already locked"
  },
  "recap": {
   "week": 12,
@@ -13,71 +13,77 @@
   "why": "the week's night games aren't all played yet"
  },
  "results": {
-  "day": "2026-11-27",
-  "state": "done"
+  "day": "2026-11-29",
+  "state": "waiting",
+  "why": "tonight's games haven't been played"
  },
  "sunday": {
   "early": {
    "results": {
-    "day": "2026-11-22",
-    "state": "done"
+    "day": "2026-11-29",
+    "state": "waiting",
+    "why": "tonight's games haven't been played"
    },
    "lock": {
-    "day": "2026-11-28",
-    "state": "no-games",
-    "why": "no Sunday 1 PM games on Sat 11/28"
+    "day": "2026-11-29",
+    "state": "locked",
+    "why": "already locked"
    },
    "quick": {
-    "state": "skipped"
+    "day": "2026-11-29",
+    "state": "waiting",
+    "why": "games not played yet"
    }
   },
   "late": {
    "results": {
-    "day": "2026-11-22",
-    "state": "done"
+    "day": "2026-11-29",
+    "state": "waiting",
+    "why": "tonight's games haven't been played"
    },
    "lock": {
-    "day": "2026-11-28",
-    "state": "no-games",
-    "why": "no Sunday 4 PM games on Sat 11/28"
+    "day": "2026-11-29",
+    "state": "locked",
+    "why": "already locked"
    },
    "quick": {
-    "state": "skipped"
+    "day": "2026-11-29",
+    "state": "waiting",
+    "why": "games not played yet"
    }
   }
  },
  "tomorrow": {
-  "day": "2026-11-29",
+  "day": "2026-11-30",
   "early": {
-   "day": "2026-11-29",
-   "state": "locked",
-   "why": "5 pick(s) locked",
-   "new": true
+   "day": "2026-11-30",
+   "state": "no-games",
+   "why": "no Sunday 1 PM games on Mon 11/30"
   },
   "late": {
-   "day": "2026-11-29",
-   "state": "locked",
-   "why": "4 pick(s) locked",
-   "new": true
+   "day": "2026-11-30",
+   "state": "no-games",
+   "why": "no Sunday 4 PM games on Mon 11/30"
   },
   "night": {
-   "day": "2026-11-29",
-   "state": "locked",
-   "why": "2 pick(s) locked",
-   "new": true
+   "day": "2026-11-30",
+   "state": "waiting",
+   "why": "locks from Mon 11/30 9 AM ET"
   }
  },
  "sunday_email": {
   "day": "2026-11-29",
-  "state": "done",
-  "new": true,
-  "picks": 11
+  "state": "done"
  },
  "sunday_results": {
-  "state": "none"
+  "day": "2026-11-29",
+  "state": "waiting",
+  "why": "0 of 3 slates graded"
  },
  "night_update": {
-  "state": "none"
+  "day": "2026-11-29",
+  "state": "waiting",
+  "why": "reads inactives from 7 PM ET"
  },
  "credits": {
   "remaining": 270,
