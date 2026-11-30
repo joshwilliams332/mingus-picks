@@ -1,0 +1,116 @@
+{
+ "date": "2026-11-30",
+ "season": 2026,
+ "week": 12,
+ "test": false,
+ "slate": "night",
+ "games": [
+  "2026_12_CAR_TB"
+ ],
+ "locked_at": "2026-11-30T22:49:02.303059+00:00",
+ "settings": {
+  "per_game": 2,
+  "model_weight": 0.3,
+  "max_gap": 0.2,
+  "min_prob": 0.54,
+  "min_edge": 0.03,
+  "min_games": 4,
+  "price_range": [
+   -200,
+   180
+  ],
+  "skip_status": [
+   "Out",
+   "Doubtful",
+   "Questionable",
+   "DNP"
+  ],
+  "min_volume": {
+   "att": 20,
+   "car": 8,
+   "tgt": 3.5
+  },
+  "min_books": 2
+ },
+ "picks": [
+  {
+   "id": "2026_12_CAR_TB-00-0037005-rec",
+   "gid": "2026_12_CAR_TB",
+   "week": 12,
+   "pid": "00-0037005",
+   "name": "Tommy Tremble",
+   "team": "CAR",
+   "opp": "TB",
+   "pos": "TE",
+   "stat": "rec",
+   "side": "u",
+   "line": 2.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 2.4,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -115,
+   "prob": 0.547,
+   "model": 0.658,
+   "market": 0.5,
+   "edge": 0.045,
+   "kickoff": "2026-11-30T20:15:00-05:00",
+   "why": "Our model's typical game for him: 1.9 vs the 2.5 line (66% for the under), stayed under 2.5 in 3 of his last 5.",
+   "deep": [
+    "Tommy Tremble U 2.5 catches \u00b7 DraftKings line; worth it at -115 or better",
+    "Projection 2.4 = half Sleeper (2.2), half our model (2.7), less 3%; season 2.6, last 3 3 per game.",
+    "Volume: 3.5 targets/game \u2192 3.6 after TB defense \u00d71.03, CAR implied 20 \u00d70.98, game script (underdog 3.5) \u00d71.00.",
+    "Efficiency: 72% catch rate (steadied toward the league) \u00d7 TB allows \u00d70.99 \u2192 71%.",
+    "Chance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better."
+   ],
+   "potd": true
+  },
+  {
+   "id": "2026_12_CAR_TB-00-0040129-rec_yds",
+   "gid": "2026_12_CAR_TB",
+   "week": 12,
+   "pid": "00-0040129",
+   "name": "Emeka Egbuka",
+   "team": "TB",
+   "opp": "CAR",
+   "pos": "WR",
+   "stat": "rec_yds",
+   "side": "u",
+   "line": 40.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 40.2,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -110,
+   "prob": 0.544,
+   "model": 0.646,
+   "market": 0.5,
+   "edge": 0.038,
+   "kickoff": "2026-11-30T20:15:00-05:00",
+   "why": "Our model's typical game for him: 30.7 vs the 40.5 line (65% for the under), stayed under 40.5 in 4 of his last 5.",
+   "deep": [
+    "Emeka Egbuka U 40.5 rec yds \u00b7 DraftKings line (opened 37.5); worth it at -110 or better",
+    "Projection 40.2 = half Sleeper (39), half our model (41.3), less 3%; season 37, last 3 34.7 per game.",
+    "Volume: 6.5 targets/game \u2192 6.7 after CAR defense \u00d71.02, TB implied 23.5 \u00d71.02, game script (favored 3.5) \u00d71.00.",
+    "Efficiency: 5.8 yds/target (steadied toward the league) \u00d7 CAR allows \u00d70.99 \u2192 5.8.",
+    "Chance: ours 65%, DraftKings' line taken as 50/50, blended 54%; clears our bar at -110 or better."
+   ]
+  }
+ ],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 CAR @ TB\n\nOur top 2:\n\n\u2b50 Tommy Tremble U 2.5 catches (to -115)\nEmeka Egbuka U 40.5 rec yds (to -110)\n\u2b50 = Play of the Day\n\nSeason: 13-6 (+5.7u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": [
+   "Tommy Tremble U 2.5 catches: Our model's typical game for him: 1.9 vs the 2.5 line (66% for the under), stayed under 2.5 in 3 of his last 5.",
+   "Emeka Egbuka U 40.5 rec yds: Our model's typical game for him: 30.7 vs the 40.5 line (65% for the under), stayed under 40.5 in 4 of his last 5."
+  ]
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 MNF picks \u00b7 Mon 11/30 \u00b7 2 picks",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">MNF picks \u00b7 Mon 11/30 \u00b7 2 picks</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 CAR @ TB\n\nOur top 2:\n\n\u2b50 Tommy Tremble U 2.5 catches (to -115)\nEmeka Egbuka U 40.5 rec yds (to -110)\n\u2b50 = Play of the Day\n\nSeason: 13-6 (+5.7u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:0 0 6px\">Why</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Tommy Tremble U 2.5 catches: Our model&#x27;s typical game for him: 1.9 vs the 2.5 line (66% for the under), stayed under 2.5 in 3 of his last 5.</pre><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Emeka Egbuka U 40.5 rec yds: Our model&#x27;s typical game for him: 30.7 vs the 40.5 line (65% for the under), stayed under 40.5 in 4 of his last 5.</pre><h3 style=\"margin:16px 0 6px\">Deep dive</h3><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Tommy Tremble U 2.5 catches \u00b7 DraftKings line; worth it at -115 or better</b><div style=\"margin-top:4px;color:#333\">Projection 2.4 = half Sleeper (2.2), half our model (2.7), less 3%; season 2.6, last 3 3 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 3.5 targets/game \u2192 3.6 after TB defense \u00d71.03, CAR implied 20 \u00d70.98, game script (underdog 3.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 72% catch rate (steadied toward the league) \u00d7 TB allows \u00d70.99 \u2192 71%.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 66%, DraftKings&#x27; line taken as 50/50, blended 55%; clears our bar at -115 or better.</div></div><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Emeka Egbuka U 40.5 rec yds \u00b7 DraftKings line (opened 37.5); worth it at -110 or better</b><div style=\"margin-top:4px;color:#333\">Projection 40.2 = half Sleeper (39), half our model (41.3), less 3%; season 37, last 3 34.7 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 6.5 targets/game \u2192 6.7 after CAR defense \u00d71.02, TB implied 23.5 \u00d71.02, game script (favored 3.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 5.8 yds/target (steadied toward the league) \u00d7 CAR allows \u00d70.99 \u2192 5.8.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 65%, DraftKings&#x27; line taken as 50/50, blended 54%; clears our bar at -110 or better.</div></div><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Locked 5:49 PM ET from DraftKings&#x27; lines (40 sides across 1 game(s)) in ESPN&#x27;s free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (&quot;to -115&quot; = take it at -115 or better); lines may have moved since.</li><li>Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can&#x27;t see). The record counts each pick at -110.</li><li>Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper&#x27;s when the site has it. The deep dive shows each piece.</li><li>Anyone listed questionable, doubtful, out or DNP was skipped. If a pick&#x27;s player is inactive, it&#x27;s graded as a void.</li><li>This football model has no backtest against real lines yet; the public record is the test.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 CAR @ TB\n\nOur top 2:\n\n\u2b50 Tommy Tremble U 2.5 catches (to -115)\nEmeka Egbuka U 40.5 rec yds (to -110)\n\u2b50 = Play of the Day\n\nSeason: 13-6 (+5.7u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nTommy Tremble U 2.5 catches: Our model's typical game for him: 1.9 vs the 2.5 line (66% for the under), stayed under 2.5 in 3 of his last 5.\n\nEmeka Egbuka U 40.5 rec yds: Our model's typical game for him: 30.7 vs the 40.5 line (65% for the under), stayed under 40.5 in 4 of his last 5.\n\nDeep dive:\nTommy Tremble U 2.5 catches \u00b7 DraftKings line; worth it at -115 or better\nProjection 2.4 = half Sleeper (2.2), half our model (2.7), less 3%; season 2.6, last 3 3 per game.\nVolume: 3.5 targets/game \u2192 3.6 after TB defense \u00d71.03, CAR implied 20 \u00d70.98, game script (underdog 3.5) \u00d71.00.\nEfficiency: 72% catch rate (steadied toward the league) \u00d7 TB allows \u00d70.99 \u2192 71%.\nChance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better.\n\nEmeka Egbuka U 40.5 rec yds \u00b7 DraftKings line (opened 37.5); worth it at -110 or better\nProjection 40.2 = half Sleeper (39), half our model (41.3), less 3%; season 37, last 3 34.7 per game.\nVolume: 6.5 targets/game \u2192 6.7 after CAR defense \u00d71.02, TB implied 23.5 \u00d71.02, game script (favored 3.5) \u00d71.00.\nEfficiency: 5.8 yds/target (steadied toward the league) \u00d7 CAR allows \u00d70.99 \u2192 5.8.\nChance: ours 65%, DraftKings' line taken as 50/50, blended 54%; clears our bar at -110 or better.\n\nNote: Locked 5:49 PM ET from DraftKings' lines (40 sides across 1 game(s)) in ESPN's free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (\"to -115\" = take it at -115 or better); lines may have moved since.\nNote: Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can't see). The record counts each pick at -110.\nNote: Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper's when the site has it. The deep dive shows each piece.\nNote: Anyone listed questionable, doubtful, out or DNP was skipped. If a pick's player is inactive, it's graded as a void.\nNote: This football model has no backtest against real lines yet; the public record is the test."
+ }
+}
