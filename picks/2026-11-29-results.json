@@ -1,0 +1,61 @@
+{
+ "date": "2026-11-29",
+ "season": 2026,
+ "week": 12,
+ "test": false,
+ "graded_at": "2026-11-30T07:55:11.385010+00:00",
+ "record": {
+  "w": 0,
+  "l": 2,
+  "p": 0,
+  "v": 0,
+  "profit": -2.0
+ },
+ "season_record": {
+  "w": 13,
+  "l": 6,
+  "p": 0,
+  "v": 0,
+  "profit": 5.726
+ },
+ "clv": {
+  "n": 2,
+  "beat": 1,
+  "same": 1,
+  "worse": 0,
+  "avg": 4.5
+ },
+ "results": [
+  {
+   "id": "2026_12_LV_CLE-00-0041547-rec_yds",
+   "status": "loss",
+   "actual": 62,
+   "profit": -1,
+   "close": {
+    "line": 43.5,
+    "open": 48.5
+   },
+   "clv": 9.0
+  },
+  {
+   "id": "2026_12_LV_CLE-00-0040663-rec",
+   "status": "loss",
+   "actual": 6,
+   "profit": -1,
+   "close": {
+    "line": 4.5,
+    "open": 3.5
+   },
+   "clv": 0.0
+  }
+ ],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football \u00b7 \u274c SNF results (LV @ CLE): 0-2 (-2.0u).\n\n\u274c KC Concepcion U 52.5 rec yds (62)\n\u274c Harold Fannin Jr. U 4.5 catches (6)\n\nSeason: 13-6 (+5.7u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": []
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 SNF results \u00b7 Sun 11/29 \u00b7 0-2 (-2.0u)",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">SNF results \u00b7 Sun 11/29 \u00b7 0-2 (-2.0u)</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football \u00b7 \u274c SNF results (LV @ CLE): 0-2 (-2.0u).\n\n\u274c KC Concepcion U 52.5 rec yds (62)\n\u274c Harold Fannin Jr. U 4.5 catches (6)\n\nSeason: 13-6 (+5.7u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Graded from nflverse box scores. A player who didn&#x27;t play is a void, like the sportsbooks do it.</li><li>Closing line (DraftKings, last line before kickoff): these picks beat it on 1 of 2, matched it on 1; average move +4.5 in our favor. Beating the closing line is the best sign of a real edge; wins and losses take hundreds of picks to mean anything.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football \u00b7 \u274c SNF results (LV @ CLE): 0-2 (-2.0u).\n\n\u274c KC Concepcion U 52.5 rec yds (62)\n\u274c Harold Fannin Jr. U 4.5 catches (6)\n\nSeason: 13-6 (+5.7u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nNote: Graded from nflverse box scores. A player who didn't play is a void, like the sportsbooks do it.\nNote: Closing line (DraftKings, last line before kickoff): these picks beat it on 1 of 2, matched it on 1; average move +4.5 in our favor. Beating the closing line is the best sign of a real edge; wins and losses take hundreds of picks to mean anything."
+ }
+}

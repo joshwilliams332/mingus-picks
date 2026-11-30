@@ -1,11 +1,11 @@
 {
- "checked": "2026-11-30T01:56:16.552159+00:00",
- "today": "2026-11-29",
+ "checked": "2026-11-30T07:55:11.385010+00:00",
+ "today": "2026-11-30",
  "odds_key": true,
  "lock": {
-  "day": "2026-11-29",
-  "state": "locked",
-  "why": "already locked"
+  "day": "2026-11-30",
+  "state": "waiting",
+  "why": "locks from Mon 11/30 9 AM ET"
  },
  "recap": {
   "week": 12,
@@ -14,8 +14,9 @@
  },
  "results": {
   "day": "2026-11-29",
-  "state": "pending",
-  "why": "nflverse hasn't published the box score yet"
+  "state": "done",
+  "new": true,
+  "record": "0-2 (-2.0u)"
  },
  "sunday": {
   "early": {
@@ -24,9 +25,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-11-29",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-11-30",
+    "state": "no-games",
+    "why": "no Sunday 1 PM games on Mon 11/30"
    },
    "quick": {
     "day": "2026-11-29",
@@ -36,13 +37,14 @@
   "late": {
    "results": {
     "day": "2026-11-29",
-    "state": "pending",
-    "why": "nflverse hasn't published the box score yet"
+    "state": "done",
+    "new": true,
+    "record": "3-1 (+1.7u)"
    },
    "lock": {
-    "day": "2026-11-29",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-11-30",
+    "state": "no-games",
+    "why": "no Sunday 4 PM games on Mon 11/30"
    },
    "quick": {
     "day": "2026-11-29",
@@ -51,35 +53,34 @@
   }
  },
  "tomorrow": {
-  "day": "2026-11-30",
+  "day": "2026-12-01",
   "early": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "state": "no-games",
-   "why": "no Sunday 1 PM games on Mon 11/30"
+   "why": "no Sunday 1 PM games on Tue 12/1"
   },
   "late": {
-   "day": "2026-11-30",
+   "day": "2026-12-01",
    "state": "no-games",
-   "why": "no Sunday 4 PM games on Mon 11/30"
+   "why": "no Sunday 4 PM games on Tue 12/1"
   },
   "night": {
-   "day": "2026-11-30",
-   "state": "waiting",
-   "why": "locks from Mon 11/30 9 AM ET"
+   "day": "2026-12-01",
+   "state": "no-games",
+   "why": "no night games on Tue 12/1"
   }
  },
  "sunday_email": {
-  "day": "2026-11-29",
-  "state": "done"
+  "state": "none"
  },
  "sunday_results": {
   "day": "2026-11-29",
-  "state": "waiting",
-  "why": "2 of 3 slates graded"
+  "state": "done",
+  "new": true,
+  "record": "7-4"
  },
  "night_update": {
-  "day": "2026-11-29",
-  "state": "done"
+  "state": "none"
  },
  "credits": {
   "remaining": 270,
