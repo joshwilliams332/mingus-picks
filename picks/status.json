@@ -1,21 +1,21 @@
 {
- "checked": "2026-11-30T22:49:02.303059+00:00",
+ "checked": "2026-12-01T03:44:27.092702+00:00",
  "today": "2026-11-30",
  "odds_key": true,
  "lock": {
   "day": "2026-11-30",
   "state": "locked",
-  "why": "2 pick(s) locked",
-  "new": true
+  "why": "already locked"
  },
  "recap": {
   "week": 12,
-  "state": "waiting",
-  "why": "the week's night games aren't all played yet"
+  "state": "pending",
+  "why": "nflverse hasn't published every game's player stats yet"
  },
  "results": {
-  "day": "2026-11-29",
-  "state": "done"
+  "day": "2026-11-30",
+  "state": "pending",
+  "why": "nflverse hasn't published the box score yet"
  },
  "sunday": {
   "early": {
