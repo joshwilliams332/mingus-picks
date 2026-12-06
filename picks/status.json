@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T21:14:04.533007+00:00",
+ "checked": "2026-12-06T00:23:45.210970+00:00",
  "today": "2026-12-05",
  "odds_key": true,
  "lock": {
@@ -50,24 +50,28 @@
   "day": "2026-12-06",
   "early": {
    "day": "2026-12-06",
-   "state": "waiting",
-   "why": "locks from Sat 12/5 7 PM ET"
+   "state": "locked",
+   "why": "5 pick(s) locked",
+   "new": true
   },
   "late": {
    "day": "2026-12-06",
-   "state": "waiting",
-   "why": "locks from Sat 12/5 7 PM ET"
+   "state": "locked",
+   "why": "5 pick(s) locked",
+   "new": true
   },
   "night": {
    "day": "2026-12-06",
-   "state": "waiting",
-   "why": "locks from Sat 12/5 7 PM ET"
+   "state": "locked",
+   "why": "2 pick(s) locked",
+   "new": true
   }
  },
  "sunday_email": {
   "day": "2026-12-06",
-  "state": "waiting",
-  "why": "0 of 3 Sunday slates locked"
+  "state": "done",
+  "new": true,
+  "picks": 12
  },
  "sunday_results": {
   "state": "none"
