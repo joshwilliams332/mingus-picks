@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T00:23:45.210970+00:00",
+ "checked": "2026-12-06T01:42:55.894229+00:00",
  "today": "2026-12-05",
  "odds_key": true,
  "lock": {
@@ -13,14 +13,16 @@
   "why": "the week's night games aren't all played yet"
  },
  "results": {
-  "day": "2026-12-03",
-  "state": "done"
+  "day": "2026-12-06",
+  "state": "waiting",
+  "why": "tonight's games haven't been played"
  },
  "sunday": {
   "early": {
    "results": {
-    "day": "2026-11-29",
-    "state": "done"
+    "day": "2026-12-06",
+    "state": "waiting",
+    "why": "tonight's games haven't been played"
    },
    "lock": {
     "day": "2026-12-05",
@@ -33,8 +35,9 @@
   },
   "late": {
    "results": {
-    "day": "2026-11-29",
-    "state": "done"
+    "day": "2026-12-06",
+    "state": "waiting",
+    "why": "tonight's games haven't been played"
    },
    "lock": {
     "day": "2026-12-05",
@@ -51,27 +54,22 @@
   "early": {
    "day": "2026-12-06",
    "state": "locked",
-   "why": "5 pick(s) locked",
-   "new": true
+   "why": "already locked"
   },
   "late": {
    "day": "2026-12-06",
    "state": "locked",
-   "why": "5 pick(s) locked",
-   "new": true
+   "why": "already locked"
   },
   "night": {
    "day": "2026-12-06",
    "state": "locked",
-   "why": "2 pick(s) locked",
-   "new": true
+   "why": "already locked"
   }
  },
  "sunday_email": {
   "day": "2026-12-06",
-  "state": "done",
-  "new": true,
-  "picks": 12
+  "state": "done"
  },
  "sunday_results": {
   "state": "none"
