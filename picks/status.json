@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-06T01:42:55.894229+00:00",
- "today": "2026-12-05",
+ "checked": "2026-12-06T07:22:31.633841+00:00",
+ "today": "2026-12-06",
  "odds_key": true,
  "lock": {
-  "day": "2026-12-05",
-  "state": "no-games",
-  "why": "no night games on Sat 12/5"
+  "day": "2026-12-06",
+  "state": "locked",
+  "why": "already locked"
  },
  "recap": {
   "week": 13,
@@ -25,12 +25,14 @@
     "why": "tonight's games haven't been played"
    },
    "lock": {
-    "day": "2026-12-05",
-    "state": "no-games",
-    "why": "no Sunday 1 PM games on Sat 12/5"
+    "day": "2026-12-06",
+    "state": "locked",
+    "why": "already locked"
    },
    "quick": {
-    "state": "skipped"
+    "day": "2026-12-06",
+    "state": "waiting",
+    "why": "games not played yet"
    }
   },
   "late": {
@@ -40,31 +42,33 @@
     "why": "tonight's games haven't been played"
    },
    "lock": {
-    "day": "2026-12-05",
-    "state": "no-games",
-    "why": "no Sunday 4 PM games on Sat 12/5"
+    "day": "2026-12-06",
+    "state": "locked",
+    "why": "already locked"
    },
    "quick": {
-    "state": "skipped"
+    "day": "2026-12-06",
+    "state": "waiting",
+    "why": "games not played yet"
    }
   }
  },
  "tomorrow": {
-  "day": "2026-12-06",
+  "day": "2026-12-07",
   "early": {
-   "day": "2026-12-06",
-   "state": "locked",
-   "why": "already locked"
+   "day": "2026-12-07",
+   "state": "no-games",
+   "why": "no Sunday 1 PM games on Mon 12/7"
   },
   "late": {
-   "day": "2026-12-06",
-   "state": "locked",
-   "why": "already locked"
+   "day": "2026-12-07",
+   "state": "no-games",
+   "why": "no Sunday 4 PM games on Mon 12/7"
   },
   "night": {
-   "day": "2026-12-06",
-   "state": "locked",
-   "why": "already locked"
+   "day": "2026-12-07",
+   "state": "waiting",
+   "why": "locks from Mon 12/7 9 AM ET"
   }
  },
  "sunday_email": {
@@ -72,10 +76,14 @@
   "state": "done"
  },
  "sunday_results": {
-  "state": "none"
+  "day": "2026-12-06",
+  "state": "waiting",
+  "why": "0 of 3 slates graded"
  },
  "night_update": {
-  "state": "none"
+  "day": "2026-12-06",
+  "state": "waiting",
+  "why": "reads inactives from 7 PM ET"
  },
  "credits": {
   "remaining": 270,
