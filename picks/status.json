@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T22:22:11.864649+00:00",
+ "checked": "2026-12-07T00:28:39.302216+00:00",
  "today": "2026-12-06",
  "odds_key": true,
  "lock": {
@@ -21,9 +21,7 @@
   "early": {
    "results": {
     "day": "2026-12-06",
-    "state": "done",
-    "new": true,
-    "record": "3-2 (+0.7u)"
+    "state": "done"
    },
    "lock": {
     "day": "2026-12-06",
@@ -32,9 +30,7 @@
    },
    "quick": {
     "day": "2026-12-06",
-    "state": "done",
-    "new": true,
-    "record": "3-2"
+    "state": "done"
    }
   },
   "late": {
@@ -84,8 +80,10 @@
  },
  "night_update": {
   "day": "2026-12-06",
-  "state": "waiting",
-  "why": "reads inactives from 7 PM ET"
+  "state": "done",
+  "new": true,
+  "changed": false,
+  "affected": 0
  },
  "credits": {
   "remaining": 270,
