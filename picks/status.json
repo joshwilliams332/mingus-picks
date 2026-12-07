@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07T00:28:39.302216+00:00",
+ "checked": "2026-12-07T01:52:59.436819+00:00",
  "today": "2026-12-06",
  "odds_key": true,
  "lock": {
@@ -14,8 +14,8 @@
  },
  "results": {
   "day": "2026-12-06",
-  "state": "waiting",
-  "why": "tonight's games haven't been played"
+  "state": "pending",
+  "why": "nflverse hasn't published the box score yet"
  },
  "sunday": {
   "early": {
@@ -36,8 +36,9 @@
   "late": {
    "results": {
     "day": "2026-12-06",
-    "state": "pending",
-    "why": "nflverse hasn't published the box score yet"
+    "state": "done",
+    "new": true,
+    "record": "0-4 (-4.0u)"
    },
    "lock": {
     "day": "2026-12-06",
@@ -46,8 +47,9 @@
    },
    "quick": {
     "day": "2026-12-06",
-    "state": "waiting",
-    "why": "not every game is final on ESPN yet"
+    "state": "done",
+    "new": true,
+    "record": "0-4"
    }
   }
  },
@@ -76,14 +78,11 @@
  "sunday_results": {
   "day": "2026-12-06",
   "state": "waiting",
-  "why": "1 of 3 slates graded"
+  "why": "2 of 3 slates graded"
  },
  "night_update": {
   "day": "2026-12-06",
-  "state": "done",
-  "new": true,
-  "changed": false,
-  "affected": 0
+  "state": "done"
  },
  "credits": {
   "remaining": 270,
