@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-07",
+ "season": 2026,
+ "week": 13,
+ "test": false,
+ "slate": "night",
+ "games": [
+  "2026_13_DAL_SEA"
+ ],
+ "locked_at": "2026-12-07T23:07:59.863651+00:00",
+ "settings": {
+  "per_game": 2,
+  "model_weight": 0.3,
+  "max_gap": 0.2,
+  "min_prob": 0.54,
+  "min_edge": 0.03,
+  "min_games": 4,
+  "price_range": [
+   -200,
+   180
+  ],
+  "skip_status": [
+   "Out",
+   "Doubtful",
+   "Questionable",
+   "DNP"
+  ],
+  "min_volume": {
+   "att": 20,
+   "car": 8,
+   "tgt": 3.5
+  },
+  "min_books": 2
+ },
+ "picks": [],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 DAL @ SEA\n\nNothing cleared our bar at tonight's prices. No plays is a play.\n\nSeason: 15-10 (+3.5u)\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": []
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 MNF picks \u00b7 Mon 12/7 \u00b7 no plays",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">MNF picks \u00b7 Mon 12/7 \u00b7 no plays</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 DAL @ SEA\n\nNothing cleared our bar at tonight&#x27;s prices. No plays is a play.\n\nSeason: 15-10 (+3.5u)\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Locked 6:07 PM ET from DraftKings&#x27; lines (36 sides across 1 game(s)) in ESPN&#x27;s free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (&quot;to -115&quot; = take it at -115 or better); lines may have moved since.</li><li>Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can&#x27;t see). The record counts each pick at -110.</li><li>Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper&#x27;s when the site has it. The deep dive shows each piece.</li><li>Anyone listed questionable, doubtful, out or DNP was skipped. If a pick&#x27;s player is inactive, it&#x27;s graded as a void.</li><li>This football model has no backtest against real lines yet; the public record is the test.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 DAL @ SEA\n\nNothing cleared our bar at tonight's prices. No plays is a play.\n\nSeason: 15-10 (+3.5u)\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nNote: Locked 6:07 PM ET from DraftKings' lines (36 sides across 1 game(s)) in ESPN's free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (\"to -115\" = take it at -115 or better); lines may have moved since.\nNote: Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can't see). The record counts each pick at -110.\nNote: Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper's when the site has it. The deep dive shows each piece.\nNote: Anyone listed questionable, doubtful, out or DNP was skipped. If a pick's player is inactive, it's graded as a void.\nNote: This football model has no backtest against real lines yet; the public record is the test."
+ }
+}
