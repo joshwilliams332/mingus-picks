@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T01:13:27.775639+00:00",
+ "checked": "2026-12-14T04:19:45.660358+00:00",
  "today": "2026-12-13",
  "odds_key": true,
  "lock": {
@@ -14,16 +14,14 @@
  },
  "results": {
   "day": "2026-12-13",
-  "state": "waiting",
-  "why": "tonight's games haven't been played"
+  "state": "pending",
+  "why": "nflverse hasn't published the box score yet"
  },
  "sunday": {
   "early": {
    "results": {
     "day": "2026-12-13",
-    "state": "done",
-    "new": true,
-    "record": "3-2 (+0.7u)"
+    "state": "done"
    },
    "lock": {
     "day": "2026-12-13",
@@ -32,17 +30,13 @@
    },
    "quick": {
     "day": "2026-12-13",
-    "state": "done",
-    "new": true,
-    "record": "3-2"
+    "state": "done"
    }
   },
   "late": {
    "results": {
     "day": "2026-12-13",
-    "state": "done",
-    "new": true,
-    "record": "4-1 (+2.6u)"
+    "state": "done"
    },
    "lock": {
     "day": "2026-12-13",
@@ -51,9 +45,7 @@
    },
    "quick": {
     "day": "2026-12-13",
-    "state": "done",
-    "new": true,
-    "record": "4-1"
+    "state": "done"
    }
   }
  },
@@ -86,10 +78,7 @@
  },
  "night_update": {
   "day": "2026-12-13",
-  "state": "done",
-  "new": true,
-  "changed": false,
-  "affected": 0
+  "state": "done"
  },
  "credits": {
   "remaining": 270,
