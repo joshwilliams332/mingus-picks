@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-14T04:19:45.660358+00:00",
- "today": "2026-12-13",
+ "checked": "2026-12-14T05:39:44.416888+00:00",
+ "today": "2026-12-14",
  "odds_key": true,
  "lock": {
-  "day": "2026-12-13",
-  "state": "locked",
-  "why": "already locked"
+  "day": "2026-12-14",
+  "state": "waiting",
+  "why": "locks from Mon 12/14 9 AM ET"
  },
  "recap": {
   "week": 14,
@@ -14,8 +14,9 @@
  },
  "results": {
   "day": "2026-12-13",
-  "state": "pending",
-  "why": "nflverse hasn't published the box score yet"
+  "state": "done",
+  "new": true,
+  "record": "1-1 (-0.1u)"
  },
  "sunday": {
   "early": {
@@ -24,9 +25,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-13",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-12-14",
+    "state": "no-games",
+    "why": "no Sunday 1 PM games on Mon 12/14"
    },
    "quick": {
     "day": "2026-12-13",
@@ -39,9 +40,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-13",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-12-14",
+    "state": "no-games",
+    "why": "no Sunday 4 PM games on Mon 12/14"
    },
    "quick": {
     "day": "2026-12-13",
@@ -50,35 +51,34 @@
   }
  },
  "tomorrow": {
-  "day": "2026-12-14",
+  "day": "2026-12-15",
   "early": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "state": "no-games",
-   "why": "no Sunday 1 PM games on Mon 12/14"
+   "why": "no Sunday 1 PM games on Tue 12/15"
   },
   "late": {
-   "day": "2026-12-14",
+   "day": "2026-12-15",
    "state": "no-games",
-   "why": "no Sunday 4 PM games on Mon 12/14"
+   "why": "no Sunday 4 PM games on Tue 12/15"
   },
   "night": {
-   "day": "2026-12-14",
-   "state": "waiting",
-   "why": "locks from Mon 12/14 9 AM ET"
+   "day": "2026-12-15",
+   "state": "no-games",
+   "why": "no night games on Tue 12/15"
   }
  },
  "sunday_email": {
-  "day": "2026-12-13",
-  "state": "done"
+  "state": "none"
  },
  "sunday_results": {
   "day": "2026-12-13",
-  "state": "waiting",
-  "why": "2 of 3 slates graded"
+  "state": "done",
+  "new": true,
+  "record": "8-4"
  },
  "night_update": {
-  "day": "2026-12-13",
-  "state": "done"
+  "state": "none"
  },
  "credits": {
   "remaining": 270,
