@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-13",
+ "season": 2026,
+ "week": 14,
+ "test": false,
+ "graded_at": "2026-12-14T01:13:27.775639+00:00",
+ "record": {
+  "w": 3,
+  "l": 2,
+  "p": 0,
+  "v": 0,
+  "profit": 0.727
+ },
+ "season_record": {
+  "w": 35,
+  "l": 23,
+  "p": 0,
+  "v": 1,
+  "profit": 8.68
+ },
+ "clv": {
+  "n": 5,
+  "beat": 1,
+  "same": 4,
+  "worse": 0,
+  "avg": 0.2
+ },
+ "results": [
+  {
+   "id": "2026_14_KC_CIN-00-0036900-rec",
+   "status": "win",
+   "actual": 7,
+   "profit": 0.909,
+   "close": {
+    "line": 7.5,
+    "open": 7.5
+   },
+   "clv": 0.0
+  },
+  {
+   "id": "2026_14_DEN_NYJ-00-0040730-rec_yds",
+   "status": "loss",
+   "actual": 66,
+   "profit": -1,
+   "close": {
+    "line": 24.5,
+    "open": 21.5
+   },
+   "clv": 1.0
+  },
+  {
+   "id": "2026_14_ATL_CLE-00-0038542-rec",
+   "status": "win",
+   "actual": 3,
+   "profit": 0.909,
+   "close": {
+    "line": 3.5,
+    "open": 4.5
+   },
+   "clv": 0.0
+  },
+  {
+   "id": "2026_14_TB_BAL-00-0039064-rec",
+   "status": "win",
+   "actual": 4,
+   "profit": 0.909,
+   "close": {
+    "line": 6.5,
+    "open": 5.5
+   },
+   "clv": 0.0
+  },
+  {
+   "id": "2026_14_IND_PHI-00-0040867-rec",
+   "status": "loss",
+   "actual": 4,
+   "profit": -1,
+   "close": {
+    "line": 3.5,
+    "open": 3.5
+   },
+   "clv": 0.0
+  }
+ ],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football \u00b7 \u2705 Sunday 1 PM results (9 games): 3-2 (+0.7u).\n\n\u2705 Ja'Marr Chase U 7.5 catches (7)\n\u274c RJ Harvey U 25.5 rec yds (66)\n\u2705 Bijan Robinson U 3.5 catches (3)\n\u2705 Zay Flowers U 6.5 catches (4)\n\u274c Makai Lemon U 3.5 catches (4)\n\nSundays: 35-23 (+8.7u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": []
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 Sunday 1 PM results \u00b7 Sun 12/13 \u00b7 3-2 (+0.7u)",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">Sunday 1 PM results \u00b7 Sun 12/13 \u00b7 3-2 (+0.7u)</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football \u00b7 \u2705 Sunday 1 PM results (9 games): 3-2 (+0.7u).\n\n\u2705 Ja&#x27;Marr Chase U 7.5 catches (7)\n\u274c RJ Harvey U 25.5 rec yds (66)\n\u2705 Bijan Robinson U 3.5 catches (3)\n\u2705 Zay Flowers U 6.5 catches (4)\n\u274c Makai Lemon U 3.5 catches (4)\n\nSundays: 35-23 (+8.7u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Graded from nflverse box scores. A player who didn&#x27;t play is a void, like the sportsbooks do it.</li><li>The Sunday record (1 PM + 4 PM games) is kept separate from the night-game record.</li><li>Closing line (DraftKings, last line before kickoff): these picks beat it on 1 of 5, matched it on 4; average move +0.2 in our favor. Beating the closing line is the best sign of a real edge; wins and losses take hundreds of picks to mean anything.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football \u00b7 \u2705 Sunday 1 PM results (9 games): 3-2 (+0.7u).\n\n\u2705 Ja'Marr Chase U 7.5 catches (7)\n\u274c RJ Harvey U 25.5 rec yds (66)\n\u2705 Bijan Robinson U 3.5 catches (3)\n\u2705 Zay Flowers U 6.5 catches (4)\n\u274c Makai Lemon U 3.5 catches (4)\n\nSundays: 35-23 (+8.7u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nNote: Graded from nflverse box scores. A player who didn't play is a void, like the sportsbooks do it.\nNote: The Sunday record (1 PM + 4 PM games) is kept separate from the night-game record.\nNote: Closing line (DraftKings, last line before kickoff): these picks beat it on 1 of 5, matched it on 4; average move +0.2 in our favor. Beating the closing line is the best sign of a real edge; wins and losses take hundreds of picks to mean anything."
+ }
+}

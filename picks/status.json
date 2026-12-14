@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T13:16:49.154149+00:00",
+ "checked": "2026-12-14T01:13:27.775639+00:00",
  "today": "2026-12-13",
  "odds_key": true,
  "lock": {
@@ -21,8 +21,9 @@
   "early": {
    "results": {
     "day": "2026-12-13",
-    "state": "waiting",
-    "why": "tonight's games haven't been played"
+    "state": "done",
+    "new": true,
+    "record": "3-2 (+0.7u)"
    },
    "lock": {
     "day": "2026-12-13",
@@ -31,15 +32,17 @@
    },
    "quick": {
     "day": "2026-12-13",
-    "state": "waiting",
-    "why": "games not played yet"
+    "state": "done",
+    "new": true,
+    "record": "3-2"
    }
   },
   "late": {
    "results": {
     "day": "2026-12-13",
-    "state": "waiting",
-    "why": "tonight's games haven't been played"
+    "state": "done",
+    "new": true,
+    "record": "4-1 (+2.6u)"
    },
    "lock": {
     "day": "2026-12-13",
@@ -48,8 +51,9 @@
    },
    "quick": {
     "day": "2026-12-13",
-    "state": "waiting",
-    "why": "games not played yet"
+    "state": "done",
+    "new": true,
+    "record": "4-1"
    }
   }
  },
@@ -78,12 +82,14 @@
  "sunday_results": {
   "day": "2026-12-13",
   "state": "waiting",
-  "why": "0 of 3 slates graded"
+  "why": "2 of 3 slates graded"
  },
  "night_update": {
   "day": "2026-12-13",
-  "state": "waiting",
-  "why": "reads inactives from 7 PM ET"
+  "state": "done",
+  "new": true,
+  "changed": false,
+  "affected": 0
  },
  "credits": {
   "remaining": 270,
