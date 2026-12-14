@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T08:59:39.725975+00:00",
+ "checked": "2026-12-14T13:50:39.021808+00:00",
  "today": "2026-12-14",
  "odds_key": true,
  "lock": {
@@ -28,8 +28,7 @@
     "why": "no Sunday 1 PM games on Mon 12/14"
    },
    "quick": {
-    "day": "2026-12-13",
-    "state": "done"
+    "state": "skipped"
    }
   },
   "late": {
@@ -43,8 +42,7 @@
     "why": "no Sunday 4 PM games on Mon 12/14"
    },
    "quick": {
-    "day": "2026-12-13",
-    "state": "done"
+    "state": "skipped"
    }
   }
  },
@@ -70,8 +68,7 @@
   "state": "none"
  },
  "sunday_results": {
-  "day": "2026-12-13",
-  "state": "done"
+  "state": "none"
  },
  "night_update": {
   "state": "none"
