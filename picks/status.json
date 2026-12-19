@@ -1,11 +1,12 @@
 {
- "checked": "2026-12-18T22:15:47.777487+00:00",
- "today": "2026-12-18",
+ "checked": "2026-12-19T15:06:20.797364+00:00",
+ "today": "2026-12-19",
  "odds_key": true,
  "lock": {
-  "day": "2026-12-18",
-  "state": "no-games",
-  "why": "no night games on Fri 12/18"
+  "day": "2026-12-19",
+  "state": "locked",
+  "why": "4 pick(s) locked",
+  "new": true
  },
  "recap": {
   "week": 15,
@@ -23,9 +24,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "state": "no-games",
-    "why": "no Sunday 1 PM games on Fri 12/18"
+    "why": "no Sunday 1 PM games on Sat 12/19"
    },
    "quick": {
     "state": "skipped"
@@ -37,9 +38,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-18",
+    "day": "2026-12-19",
     "state": "no-games",
-    "why": "no Sunday 4 PM games on Fri 12/18"
+    "why": "no Sunday 4 PM games on Sat 12/19"
    },
    "quick": {
     "state": "skipped"
@@ -47,25 +48,27 @@
   }
  },
  "tomorrow": {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "early": {
-   "day": "2026-12-19",
-   "state": "no-games",
-   "why": "no Sunday 1 PM games on Sat 12/19"
+   "day": "2026-12-20",
+   "state": "waiting",
+   "why": "locks from Sat 12/19 7 PM ET"
   },
   "late": {
-   "day": "2026-12-19",
-   "state": "no-games",
-   "why": "no Sunday 4 PM games on Sat 12/19"
+   "day": "2026-12-20",
+   "state": "waiting",
+   "why": "locks from Sat 12/19 7 PM ET"
   },
   "night": {
-   "day": "2026-12-19",
+   "day": "2026-12-20",
    "state": "waiting",
-   "why": "locks from Sat 12/19 9 AM ET"
+   "why": "locks from Sat 12/19 7 PM ET"
   }
  },
  "sunday_email": {
-  "state": "none"
+  "day": "2026-12-20",
+  "state": "waiting",
+  "why": "0 of 3 Sunday slates locked"
  },
  "sunday_results": {
   "state": "none"
