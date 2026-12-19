@@ -1,12 +1,11 @@
 {
- "checked": "2026-12-19T15:06:20.797364+00:00",
+ "checked": "2026-12-19T17:30:47.841135+00:00",
  "today": "2026-12-19",
  "odds_key": true,
  "lock": {
   "day": "2026-12-19",
   "state": "locked",
-  "why": "4 pick(s) locked",
-  "new": true
+  "why": "already locked"
  },
  "recap": {
   "week": 15,
@@ -14,8 +13,9 @@
   "why": "the week's night games aren't all played yet"
  },
  "results": {
-  "day": "2026-12-17",
-  "state": "done"
+  "day": "2026-12-19",
+  "state": "waiting",
+  "why": "tonight's games haven't been played"
  },
  "sunday": {
   "early": {
