@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T01:57:33.678725+00:00",
+ "checked": "2026-12-20T04:51:16.244251+00:00",
  "today": "2026-12-19",
  "odds_key": true,
  "lock": {
@@ -13,15 +13,16 @@
   "why": "the week's night games aren't all played yet"
  },
  "results": {
-  "day": "2026-12-19",
-  "state": "pending",
-  "why": "nflverse hasn't published the box score yet"
+  "day": "2026-12-20",
+  "state": "waiting",
+  "why": "tonight's games haven't been played"
  },
  "sunday": {
   "early": {
    "results": {
-    "day": "2026-12-13",
-    "state": "done"
+    "day": "2026-12-20",
+    "state": "waiting",
+    "why": "tonight's games haven't been played"
    },
    "lock": {
     "day": "2026-12-19",
@@ -34,8 +35,9 @@
   },
   "late": {
    "results": {
-    "day": "2026-12-13",
-    "state": "done"
+    "day": "2026-12-20",
+    "state": "waiting",
+    "why": "tonight's games haven't been played"
    },
    "lock": {
     "day": "2026-12-19",
@@ -52,27 +54,22 @@
   "early": {
    "day": "2026-12-20",
    "state": "locked",
-   "why": "5 pick(s) locked",
-   "new": true
+   "why": "already locked"
   },
   "late": {
    "day": "2026-12-20",
    "state": "locked",
-   "why": "5 pick(s) locked",
-   "new": true
+   "why": "already locked"
   },
   "night": {
    "day": "2026-12-20",
    "state": "locked",
-   "why": "2 pick(s) locked",
-   "new": true
+   "why": "already locked"
   }
  },
  "sunday_email": {
   "day": "2026-12-20",
-  "state": "done",
-  "new": true,
-  "picks": 12
+  "state": "done"
  },
  "sunday_results": {
   "state": "none"
