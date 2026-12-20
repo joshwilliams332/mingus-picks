@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20T22:49:30.242730+00:00",
+ "checked": "2026-12-20T23:36:51.043713+00:00",
  "today": "2026-12-20",
  "odds_key": true,
  "lock": {
@@ -21,9 +21,7 @@
   "early": {
    "results": {
     "day": "2026-12-20",
-    "state": "done",
-    "new": true,
-    "record": "2-3 (-1.2u)"
+    "state": "done"
    },
    "lock": {
     "day": "2026-12-20",
@@ -32,9 +30,7 @@
    },
    "quick": {
     "day": "2026-12-20",
-    "state": "done",
-    "new": true,
-    "record": "2-3"
+    "state": "done"
    }
   },
   "late": {
