@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-20",
+ "season": 2026,
+ "week": 15,
+ "test": false,
+ "slate": "night",
+ "games": [
+  "2026_15_DET_MIN"
+ ],
+ "locked_at": "2026-12-20T01:57:33.678725+00:00",
+ "settings": {
+  "per_game": 2,
+  "model_weight": 0.3,
+  "max_gap": 0.2,
+  "min_prob": 0.54,
+  "min_edge": 0.03,
+  "min_games": 4,
+  "price_range": [
+   -200,
+   180
+  ],
+  "skip_status": [
+   "Out",
+   "Doubtful",
+   "Questionable",
+   "DNP"
+  ],
+  "min_volume": {
+   "att": 20,
+   "car": 8,
+   "tgt": 3.5
+  },
+  "min_books": 2
+ },
+ "picks": [
+  {
+   "id": "2026_15_DET_MIN-00-0036963-rec",
+   "gid": "2026_15_DET_MIN",
+   "week": 15,
+   "pid": "00-0036963",
+   "name": "Amon-Ra St. Brown",
+   "team": "DET",
+   "opp": "MIN",
+   "pos": "WR",
+   "stat": "rec",
+   "side": "u",
+   "line": 7.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 6.6,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -120,
+   "prob": 0.559,
+   "model": 0.696,
+   "market": 0.5,
+   "edge": 0.067,
+   "kickoff": "2026-12-20T20:20:00-05:00",
+   "why": "Our model's typical game for him: 5.5 vs the 7.5 line (70% for the under), MIN allows the 6th fewest catches to WRs; stayed under 7.5 in 4 of his last 5.",
+   "deep": [
+    "Amon-Ra St. Brown U 7.5 catches \u00b7 DraftKings line (opened 6.5); worth it at -120 or better",
+    "Projection 6.6 = half Sleeper (6.5), half our model (6.7), less 3%; season 7.2, last 3 7.7 per game.",
+    "Volume: 9.4 targets/game \u2192 9 after MIN defense \u00d70.98, DET implied 20 \u00d70.97, game script (underdog 4.5) \u00d71.00.",
+    "Efficiency: 71% catch rate (steadied toward the league) \u00d7 MIN allows \u00d70.99 \u2192 70%.",
+    "Chance: ours 70%, DraftKings' line taken as 50/50, blended 56%; clears our bar at -120 or better."
+   ],
+   "potd": true
+  },
+  {
+   "id": "2026_15_DET_MIN-00-0036322-rec",
+   "gid": "2026_15_DET_MIN",
+   "week": 15,
+   "pid": "00-0036322",
+   "name": "Justin Jefferson",
+   "team": "MIN",
+   "opp": "DET",
+   "pos": "WR",
+   "stat": "rec",
+   "side": "u",
+   "line": 7.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 7.0,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -115,
+   "prob": 0.55,
+   "model": 0.666,
+   "market": 0.5,
+   "edge": 0.05,
+   "kickoff": "2026-12-20T20:20:00-05:00",
+   "why": "Our model's typical game for him: 5.7 vs the 7.5 line (67% for the under).",
+   "deep": [
+    "Justin Jefferson U 7.5 catches \u00b7 DraftKings line; worth it at -115 or better",
+    "Projection 7 = half Sleeper (6.2), half our model (7.9), less 3%; season 6.2, last 3 9.3 per game.",
+    "Volume: 11.4 targets/game \u2192 12 after DET defense \u00d71.03, MIN implied 24.5 \u00d71.02, game script (favored 4.5) \u00d71.00.",
+    "Efficiency: 62% catch rate (steadied toward the league) \u00d7 DET allows \u00d71.00 \u2192 62%.",
+    "Chance: ours 67%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better."
+   ]
+  }
+ ],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football best bets \u00b7 SNF \u00b7 DET @ MIN\n\nOur top 2:\n\n\u2b50 Amon-Ra St. Brown U 7.5 catches (to -120)\nJustin Jefferson U 7.5 catches (to -115)\n\u2b50 = Play of the Day\n\nSeason: 18-11 (+5.3u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": [
+   "Amon-Ra St. Brown U 7.5 catches: Our model's typical game for him: 5.5 vs the 7.5 line (70% for the under), MIN allows the 6th fewest catches to WRs; stayed under 7.5 in 4 of his last 5.",
+   "Justin Jefferson U 7.5 catches: Our model's typical game for him: 5.7 vs the 7.5 line (67% for the under)."
+  ]
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 SNF picks \u00b7 Sun 12/20 \u00b7 2 picks",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">SNF picks \u00b7 Sun 12/20 \u00b7 2 picks</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football best bets \u00b7 SNF \u00b7 DET @ MIN\n\nOur top 2:\n\n\u2b50 Amon-Ra St. Brown U 7.5 catches (to -120)\nJustin Jefferson U 7.5 catches (to -115)\n\u2b50 = Play of the Day\n\nSeason: 18-11 (+5.3u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:0 0 6px\">Why</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Amon-Ra St. Brown U 7.5 catches: Our model&#x27;s typical game for him: 5.5 vs the 7.5 line (70% for the under), MIN allows the 6th fewest catches to WRs; stayed under 7.5 in 4 of his last 5.</pre><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Justin Jefferson U 7.5 catches: Our model&#x27;s typical game for him: 5.7 vs the 7.5 line (67% for the under).</pre><h3 style=\"margin:16px 0 6px\">Deep dive</h3><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Amon-Ra St. Brown U 7.5 catches \u00b7 DraftKings line (opened 6.5); worth it at -120 or better</b><div style=\"margin-top:4px;color:#333\">Projection 6.6 = half Sleeper (6.5), half our model (6.7), less 3%; season 7.2, last 3 7.7 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 9.4 targets/game \u2192 9 after MIN defense \u00d70.98, DET implied 20 \u00d70.97, game script (underdog 4.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 71% catch rate (steadied toward the league) \u00d7 MIN allows \u00d70.99 \u2192 70%.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 70%, DraftKings&#x27; line taken as 50/50, blended 56%; clears our bar at -120 or better.</div></div><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Justin Jefferson U 7.5 catches \u00b7 DraftKings line; worth it at -115 or better</b><div style=\"margin-top:4px;color:#333\">Projection 7 = half Sleeper (6.2), half our model (7.9), less 3%; season 6.2, last 3 9.3 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 11.4 targets/game \u2192 12 after DET defense \u00d71.03, MIN implied 24.5 \u00d71.02, game script (favored 4.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 62% catch rate (steadied toward the league) \u00d7 DET allows \u00d71.00 \u2192 62%.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 67%, DraftKings&#x27; line taken as 50/50, blended 55%; clears our bar at -115 or better.</div></div><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Locked about 23 hours before kickoff, before inactives come out (90 minutes before kickoff). Locked picks don&#x27;t change: a pick whose player ends up inactive is graded as a void.</li><li>Locked 8:57 PM ET from DraftKings&#x27; lines (38 sides across 1 game(s)) in ESPN&#x27;s free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (&quot;to -115&quot; = take it at -115 or better); lines may have moved since.</li><li>Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can&#x27;t see). The record counts each pick at -110.</li><li>Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper&#x27;s when the site has it. The deep dive shows each piece.</li><li>Anyone listed questionable, doubtful, out or DNP was skipped. If a pick&#x27;s player is inactive, it&#x27;s graded as a void.</li><li>This football model has no backtest against real lines yet; the public record is the test.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football best bets \u00b7 SNF \u00b7 DET @ MIN\n\nOur top 2:\n\n\u2b50 Amon-Ra St. Brown U 7.5 catches (to -120)\nJustin Jefferson U 7.5 catches (to -115)\n\u2b50 = Play of the Day\n\nSeason: 18-11 (+5.3u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nAmon-Ra St. Brown U 7.5 catches: Our model's typical game for him: 5.5 vs the 7.5 line (70% for the under), MIN allows the 6th fewest catches to WRs; stayed under 7.5 in 4 of his last 5.\n\nJustin Jefferson U 7.5 catches: Our model's typical game for him: 5.7 vs the 7.5 line (67% for the under).\n\nDeep dive:\nAmon-Ra St. Brown U 7.5 catches \u00b7 DraftKings line (opened 6.5); worth it at -120 or better\nProjection 6.6 = half Sleeper (6.5), half our model (6.7), less 3%; season 7.2, last 3 7.7 per game.\nVolume: 9.4 targets/game \u2192 9 after MIN defense \u00d70.98, DET implied 20 \u00d70.97, game script (underdog 4.5) \u00d71.00.\nEfficiency: 71% catch rate (steadied toward the league) \u00d7 MIN allows \u00d70.99 \u2192 70%.\nChance: ours 70%, DraftKings' line taken as 50/50, blended 56%; clears our bar at -120 or better.\n\nJustin Jefferson U 7.5 catches \u00b7 DraftKings line; worth it at -115 or better\nProjection 7 = half Sleeper (6.2), half our model (7.9), less 3%; season 6.2, last 3 9.3 per game.\nVolume: 11.4 targets/game \u2192 12 after DET defense \u00d71.03, MIN implied 24.5 \u00d71.02, game script (favored 4.5) \u00d71.00.\nEfficiency: 62% catch rate (steadied toward the league) \u00d7 DET allows \u00d71.00 \u2192 62%.\nChance: ours 67%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better.\n\nNote: Locked about 23 hours before kickoff, before inactives come out (90 minutes before kickoff). Locked picks don't change: a pick whose player ends up inactive is graded as a void.\nNote: Locked 8:57 PM ET from DraftKings' lines (38 sides across 1 game(s)) in ESPN's free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (\"to -115\" = take it at -115 or better); lines may have moved since.\nNote: Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can't see). The record counts each pick at -110.\nNote: Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper's when the site has it. The deep dive shows each piece.\nNote: Anyone listed questionable, doubtful, out or DNP was skipped. If a pick's player is inactive, it's graded as a void.\nNote: This football model has no backtest against real lines yet; the public record is the test."
+ }
+}
