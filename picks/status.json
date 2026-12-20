@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-20T04:51:16.244251+00:00",
- "today": "2026-12-19",
+ "checked": "2026-12-20T15:22:51.876345+00:00",
+ "today": "2026-12-20",
  "odds_key": true,
  "lock": {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "state": "locked",
   "why": "already locked"
  },
@@ -25,12 +25,14 @@
     "why": "tonight's games haven't been played"
    },
    "lock": {
-    "day": "2026-12-19",
-    "state": "no-games",
-    "why": "no Sunday 1 PM games on Sat 12/19"
+    "day": "2026-12-20",
+    "state": "locked",
+    "why": "already locked"
    },
    "quick": {
-    "state": "skipped"
+    "day": "2026-12-20",
+    "state": "waiting",
+    "why": "games not played yet"
    }
   },
   "late": {
@@ -40,31 +42,33 @@
     "why": "tonight's games haven't been played"
    },
    "lock": {
-    "day": "2026-12-19",
-    "state": "no-games",
-    "why": "no Sunday 4 PM games on Sat 12/19"
+    "day": "2026-12-20",
+    "state": "locked",
+    "why": "already locked"
    },
    "quick": {
-    "state": "skipped"
+    "day": "2026-12-20",
+    "state": "waiting",
+    "why": "games not played yet"
    }
   }
  },
  "tomorrow": {
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "early": {
-   "day": "2026-12-20",
-   "state": "locked",
-   "why": "already locked"
+   "day": "2026-12-21",
+   "state": "no-games",
+   "why": "no Sunday 1 PM games on Mon 12/21"
   },
   "late": {
-   "day": "2026-12-20",
-   "state": "locked",
-   "why": "already locked"
+   "day": "2026-12-21",
+   "state": "no-games",
+   "why": "no Sunday 4 PM games on Mon 12/21"
   },
   "night": {
-   "day": "2026-12-20",
-   "state": "locked",
-   "why": "already locked"
+   "day": "2026-12-21",
+   "state": "waiting",
+   "why": "locks from Mon 12/21 9 AM ET"
   }
  },
  "sunday_email": {
@@ -72,10 +76,14 @@
   "state": "done"
  },
  "sunday_results": {
-  "state": "none"
+  "day": "2026-12-20",
+  "state": "waiting",
+  "why": "0 of 3 slates graded"
  },
  "night_update": {
-  "state": "none"
+  "day": "2026-12-20",
+  "state": "waiting",
+  "why": "reads inactives from 7 PM ET"
  },
  "credits": {
   "remaining": 270,
