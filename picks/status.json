@@ -1,12 +1,11 @@
 {
- "checked": "2026-12-21T19:17:35.822269+00:00",
+ "checked": "2026-12-21T21:37:22.712862+00:00",
  "today": "2026-12-21",
  "odds_key": true,
  "lock": {
   "day": "2026-12-21",
   "state": "locked",
-  "why": "0 pick(s) locked",
-  "new": true
+  "why": "already locked"
  },
  "recap": {
   "week": 15,
