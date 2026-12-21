@@ -1,11 +1,12 @@
 {
- "checked": "2026-12-21T13:12:16.059837+00:00",
+ "checked": "2026-12-21T19:17:35.822269+00:00",
  "today": "2026-12-21",
  "odds_key": true,
  "lock": {
   "day": "2026-12-21",
-  "state": "waiting",
-  "why": "locks from Mon 12/21 9 AM ET"
+  "state": "locked",
+  "why": "0 pick(s) locked",
+  "new": true
  },
  "recap": {
   "week": 15,
@@ -14,9 +15,7 @@
  },
  "results": {
   "day": "2026-12-20",
-  "state": "done",
-  "new": true,
-  "record": "1-1 (-0.1u)"
+  "state": "done"
  },
  "sunday": {
   "early": {
