@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-21T02:42:30.794659+00:00",
- "today": "2026-12-20",
+ "checked": "2026-12-21T05:15:54.333840+00:00",
+ "today": "2026-12-21",
  "odds_key": true,
  "lock": {
-  "day": "2026-12-20",
-  "state": "locked",
-  "why": "already locked"
+  "day": "2026-12-21",
+  "state": "waiting",
+  "why": "locks from Mon 12/21 9 AM ET"
  },
  "recap": {
   "week": 15,
@@ -24,9 +24,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-20",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-12-21",
+    "state": "no-games",
+    "why": "no Sunday 1 PM games on Mon 12/21"
    },
    "quick": {
     "day": "2026-12-20",
@@ -36,54 +36,48 @@
   "late": {
    "results": {
     "day": "2026-12-20",
-    "state": "done",
-    "new": true,
-    "record": "3-2 (+0.7u)"
+    "state": "done"
    },
    "lock": {
-    "day": "2026-12-20",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-12-21",
+    "state": "no-games",
+    "why": "no Sunday 4 PM games on Mon 12/21"
    },
    "quick": {
     "day": "2026-12-20",
-    "state": "done",
-    "new": true,
-    "record": "3-2"
+    "state": "done"
    }
   }
  },
  "tomorrow": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "early": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "state": "no-games",
-   "why": "no Sunday 1 PM games on Mon 12/21"
+   "why": "no Sunday 1 PM games on Tue 12/22"
   },
   "late": {
-   "day": "2026-12-21",
+   "day": "2026-12-22",
    "state": "no-games",
-   "why": "no Sunday 4 PM games on Mon 12/21"
+   "why": "no Sunday 4 PM games on Tue 12/22"
   },
   "night": {
-   "day": "2026-12-21",
-   "state": "waiting",
-   "why": "locks from Mon 12/21 9 AM ET"
+   "day": "2026-12-22",
+   "state": "no-games",
+   "why": "no night games on Tue 12/22"
   }
  },
  "sunday_email": {
-  "day": "2026-12-20",
-  "state": "done"
+  "state": "none"
  },
  "sunday_results": {
   "day": "2026-12-20",
-  "state": "waiting",
-  "why": "2 of 3 slates graded"
+  "state": "done",
+  "new": true,
+  "record": "6-6"
  },
  "night_update": {
-  "day": "2026-12-20",
-  "state": "missed",
-  "why": "the game started before the update ran"
+  "state": "none"
  },
  "credits": {
   "remaining": 270,
