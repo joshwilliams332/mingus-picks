@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T05:15:54.333840+00:00",
+ "checked": "2026-12-21T13:12:16.059837+00:00",
  "today": "2026-12-21",
  "odds_key": true,
  "lock": {
@@ -14,8 +14,9 @@
  },
  "results": {
   "day": "2026-12-20",
-  "state": "pending",
-  "why": "nflverse hasn't published the box score yet"
+  "state": "done",
+  "new": true,
+  "record": "1-1 (-0.1u)"
  },
  "sunday": {
   "early": {
@@ -29,8 +30,7 @@
     "why": "no Sunday 1 PM games on Mon 12/21"
    },
    "quick": {
-    "day": "2026-12-20",
-    "state": "done"
+    "state": "skipped"
    }
   },
   "late": {
@@ -44,8 +44,7 @@
     "why": "no Sunday 4 PM games on Mon 12/21"
    },
    "quick": {
-    "day": "2026-12-20",
-    "state": "done"
+    "state": "skipped"
    }
   }
  },
@@ -71,10 +70,7 @@
   "state": "none"
  },
  "sunday_results": {
-  "day": "2026-12-20",
-  "state": "done",
-  "new": true,
-  "record": "6-6"
+  "state": "none"
  },
  "night_update": {
   "state": "none"
