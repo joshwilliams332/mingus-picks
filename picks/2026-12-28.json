@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-28",
+ "season": 2026,
+ "week": 16,
+ "test": false,
+ "slate": "night",
+ "games": [
+  "2026_16_NYG_DET"
+ ],
+ "locked_at": "2026-12-28T20:14:27.013779+00:00",
+ "settings": {
+  "per_game": 2,
+  "model_weight": 0.3,
+  "max_gap": 0.2,
+  "min_prob": 0.54,
+  "min_edge": 0.03,
+  "min_games": 4,
+  "price_range": [
+   -200,
+   180
+  ],
+  "skip_status": [
+   "Out",
+   "Doubtful",
+   "Questionable",
+   "DNP"
+  ],
+  "min_volume": {
+   "att": 20,
+   "car": 8,
+   "tgt": 3.5
+  },
+  "min_books": 2
+ },
+ "picks": [
+  {
+   "id": "2026_16_NYG_DET-00-0037240-rec",
+   "gid": "2026_16_NYG_DET",
+   "week": 16,
+   "pid": "00-0037240",
+   "name": "Jameson Williams",
+   "team": "DET",
+   "opp": "NYG",
+   "pos": "WR",
+   "stat": "rec",
+   "side": "u",
+   "line": 4.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 4.2,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -115,
+   "prob": 0.549,
+   "model": 0.664,
+   "market": 0.5,
+   "edge": 0.048,
+   "kickoff": "2026-12-28T20:15:00-05:00",
+   "why": "Our model's typical game for him: 3.4 vs the 4.5 line (66% for the under).",
+   "deep": [
+    "Jameson Williams U 4.5 catches \u00b7 DraftKings line; worth it at -115 or better",
+    "Projection 4.2 = half Sleeper (3.8), half our model (4.6), less 3%; season 3.9, last 3 4.3 per game.",
+    "Volume: 6.5 targets/game \u2192 6.8 after NYG defense \u00d70.99, DET implied 28.5 \u00d71.05, game script (favored 6.5) \u00d71.00.",
+    "Efficiency: 64% catch rate (steadied toward the league) \u00d7 NYG allows \u00d70.99 \u2192 64%.",
+    "Chance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better."
+   ],
+   "potd": true
+  },
+  {
+   "id": "2026_16_NYG_DET-00-0039065-rec",
+   "gid": "2026_16_NYG_DET",
+   "week": 16,
+   "pid": "00-0039065",
+   "name": "Sam LaPorta",
+   "team": "DET",
+   "opp": "NYG",
+   "pos": "TE",
+   "stat": "rec",
+   "side": "u",
+   "line": 4.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 4.2,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -115,
+   "prob": 0.549,
+   "model": 0.664,
+   "market": 0.5,
+   "edge": 0.048,
+   "kickoff": "2026-12-28T20:15:00-05:00",
+   "why": "Our model's typical game for him: 3.5 vs the 4.5 line (66% for the under), stayed under 4.5 in 4 of his last 5.",
+   "deep": [
+    "Sam LaPorta U 4.5 catches \u00b7 DraftKings line; worth it at -115 or better",
+    "Projection 4.2 = half Sleeper (4), half our model (4.4), less 3%; season 3.9, last 3 3.7 per game.",
+    "Volume: 5.9 targets/game \u2192 6.3 after NYG defense \u00d71.01, DET implied 28.5 \u00d71.05, game script (favored 6.5) \u00d71.00.",
+    "Efficiency: 67% catch rate (steadied toward the league) \u00d7 NYG allows \u00d71.00 \u2192 67%.",
+    "Chance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better."
+   ]
+  }
+ ],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 NYG @ DET\n\nOur top 2:\n\n\u2b50 Jameson Williams U 4.5 catches (to -115)\nSam LaPorta U 4.5 catches (to -115)\n\u2b50 = Play of the Day\n\nSeason: 27-22 (+2.5u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": [
+   "Jameson Williams U 4.5 catches: Our model's typical game for him: 3.4 vs the 4.5 line (66% for the under).",
+   "Sam LaPorta U 4.5 catches: Our model's typical game for him: 3.5 vs the 4.5 line (66% for the under), stayed under 4.5 in 4 of his last 5."
+  ]
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 MNF picks \u00b7 Mon 12/28 \u00b7 2 picks",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">MNF picks \u00b7 Mon 12/28 \u00b7 2 picks</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 NYG @ DET\n\nOur top 2:\n\n\u2b50 Jameson Williams U 4.5 catches (to -115)\nSam LaPorta U 4.5 catches (to -115)\n\u2b50 = Play of the Day\n\nSeason: 27-22 (+2.5u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:0 0 6px\">Why</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Jameson Williams U 4.5 catches: Our model&#x27;s typical game for him: 3.4 vs the 4.5 line (66% for the under).</pre><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Sam LaPorta U 4.5 catches: Our model&#x27;s typical game for him: 3.5 vs the 4.5 line (66% for the under), stayed under 4.5 in 4 of his last 5.</pre><h3 style=\"margin:16px 0 6px\">Deep dive</h3><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Jameson Williams U 4.5 catches \u00b7 DraftKings line; worth it at -115 or better</b><div style=\"margin-top:4px;color:#333\">Projection 4.2 = half Sleeper (3.8), half our model (4.6), less 3%; season 3.9, last 3 4.3 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 6.5 targets/game \u2192 6.8 after NYG defense \u00d70.99, DET implied 28.5 \u00d71.05, game script (favored 6.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 64% catch rate (steadied toward the league) \u00d7 NYG allows \u00d70.99 \u2192 64%.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 66%, DraftKings&#x27; line taken as 50/50, blended 55%; clears our bar at -115 or better.</div></div><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Sam LaPorta U 4.5 catches \u00b7 DraftKings line; worth it at -115 or better</b><div style=\"margin-top:4px;color:#333\">Projection 4.2 = half Sleeper (4), half our model (4.4), less 3%; season 3.9, last 3 3.7 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 5.9 targets/game \u2192 6.3 after NYG defense \u00d71.01, DET implied 28.5 \u00d71.05, game script (favored 6.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 67% catch rate (steadied toward the league) \u00d7 NYG allows \u00d71.00 \u2192 67%.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 66%, DraftKings&#x27; line taken as 50/50, blended 55%; clears our bar at -115 or better.</div></div><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Locked about 5 hours before kickoff, before inactives come out (90 minutes before kickoff). Locked picks don&#x27;t change: a pick whose player ends up inactive is graded as a void.</li><li>Locked 3:14 PM ET from DraftKings&#x27; lines (32 sides across 1 game(s)) in ESPN&#x27;s free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (&quot;to -115&quot; = take it at -115 or better); lines may have moved since.</li><li>Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can&#x27;t see). The record counts each pick at -110.</li><li>Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper&#x27;s when the site has it. The deep dive shows each piece.</li><li>Anyone listed questionable, doubtful, out or DNP was skipped. If a pick&#x27;s player is inactive, it&#x27;s graded as a void.</li><li>This football model has no backtest against real lines yet; the public record is the test.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football best bets \u00b7 MNF \u00b7 NYG @ DET\n\nOur top 2:\n\n\u2b50 Jameson Williams U 4.5 catches (to -115)\nSam LaPorta U 4.5 catches (to -115)\n\u2b50 = Play of the Day\n\nSeason: 27-22 (+2.5u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nJameson Williams U 4.5 catches: Our model's typical game for him: 3.4 vs the 4.5 line (66% for the under).\n\nSam LaPorta U 4.5 catches: Our model's typical game for him: 3.5 vs the 4.5 line (66% for the under), stayed under 4.5 in 4 of his last 5.\n\nDeep dive:\nJameson Williams U 4.5 catches \u00b7 DraftKings line; worth it at -115 or better\nProjection 4.2 = half Sleeper (3.8), half our model (4.6), less 3%; season 3.9, last 3 4.3 per game.\nVolume: 6.5 targets/game \u2192 6.8 after NYG defense \u00d70.99, DET implied 28.5 \u00d71.05, game script (favored 6.5) \u00d71.00.\nEfficiency: 64% catch rate (steadied toward the league) \u00d7 NYG allows \u00d70.99 \u2192 64%.\nChance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better.\n\nSam LaPorta U 4.5 catches \u00b7 DraftKings line; worth it at -115 or better\nProjection 4.2 = half Sleeper (4), half our model (4.4), less 3%; season 3.9, last 3 3.7 per game.\nVolume: 5.9 targets/game \u2192 6.3 after NYG defense \u00d71.01, DET implied 28.5 \u00d71.05, game script (favored 6.5) \u00d71.00.\nEfficiency: 67% catch rate (steadied toward the league) \u00d7 NYG allows \u00d71.00 \u2192 67%.\nChance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better.\n\nNote: Locked about 5 hours before kickoff, before inactives come out (90 minutes before kickoff). Locked picks don't change: a pick whose player ends up inactive is graded as a void.\nNote: Locked 3:14 PM ET from DraftKings' lines (32 sides across 1 game(s)) in ESPN's free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (\"to -115\" = take it at -115 or better); lines may have moved since.\nNote: Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can't see). The record counts each pick at -110.\nNote: Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper's when the site has it. The deep dive shows each piece.\nNote: Anyone listed questionable, doubtful, out or DNP was skipped. If a pick's player is inactive, it's graded as a void.\nNote: This football model has no backtest against real lines yet; the public record is the test."
+ }
+}

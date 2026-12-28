@@ -1,11 +1,12 @@
 {
- "checked": "2026-12-28T05:58:26.409799+00:00",
+ "checked": "2026-12-28T20:14:27.013779+00:00",
  "today": "2026-12-28",
  "odds_key": true,
  "lock": {
   "day": "2026-12-28",
-  "state": "waiting",
-  "why": "locks from Mon 12/28 9 AM ET"
+  "state": "locked",
+  "why": "2 pick(s) locked",
+  "new": true
  },
  "recap": {
   "week": 16,
@@ -14,9 +15,7 @@
  },
  "results": {
   "day": "2026-12-27",
-  "state": "done",
-  "new": true,
-  "record": "1-1 (-0.1u)"
+  "state": "done"
  },
  "sunday": {
   "early": {
@@ -30,16 +29,13 @@
     "why": "no Sunday 1 PM games on Mon 12/28"
    },
    "quick": {
-    "day": "2026-12-27",
-    "state": "done"
+    "state": "skipped"
    }
   },
   "late": {
    "results": {
     "day": "2026-12-27",
-    "state": "done",
-    "new": true,
-    "record": "2-2 (-0.2u)"
+    "state": "done"
    },
    "lock": {
     "day": "2026-12-28",
@@ -47,10 +43,7 @@
     "why": "no Sunday 4 PM games on Mon 12/28"
    },
    "quick": {
-    "day": "2026-12-27",
-    "state": "done",
-    "new": true,
-    "record": "2-2"
+    "state": "skipped"
    }
   }
  },
@@ -76,10 +69,7 @@
   "state": "none"
  },
  "sunday_results": {
-  "day": "2026-12-27",
-  "state": "done",
-  "new": true,
-  "record": "6-4"
+  "state": "none"
  },
  "night_update": {
   "state": "none"
