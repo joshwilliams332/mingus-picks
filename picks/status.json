@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-27T23:57:28.907910+00:00",
- "today": "2026-12-27",
+ "checked": "2026-12-28T05:58:26.409799+00:00",
+ "today": "2026-12-28",
  "odds_key": true,
  "lock": {
-  "day": "2026-12-27",
-  "state": "locked",
-  "why": "already locked"
+  "day": "2026-12-28",
+  "state": "waiting",
+  "why": "locks from Mon 12/28 9 AM ET"
  },
  "recap": {
   "week": 16,
@@ -14,8 +14,9 @@
  },
  "results": {
   "day": "2026-12-27",
-  "state": "waiting",
-  "why": "tonight's games haven't been played"
+  "state": "done",
+  "new": true,
+  "record": "1-1 (-0.1u)"
  },
  "sunday": {
   "early": {
@@ -24,9 +25,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-27",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-12-28",
+    "state": "no-games",
+    "why": "no Sunday 1 PM games on Mon 12/28"
    },
    "quick": {
     "day": "2026-12-27",
@@ -36,52 +37,52 @@
   "late": {
    "results": {
     "day": "2026-12-27",
-    "state": "pending",
-    "why": "nflverse hasn't published the box score yet"
+    "state": "done",
+    "new": true,
+    "record": "2-2 (-0.2u)"
    },
    "lock": {
-    "day": "2026-12-27",
-    "state": "locked",
-    "why": "already locked"
+    "day": "2026-12-28",
+    "state": "no-games",
+    "why": "no Sunday 4 PM games on Mon 12/28"
    },
    "quick": {
     "day": "2026-12-27",
-    "state": "waiting",
-    "why": "not every game is final on ESPN yet"
+    "state": "done",
+    "new": true,
+    "record": "2-2"
    }
   }
  },
  "tomorrow": {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "early": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "state": "no-games",
-   "why": "no Sunday 1 PM games on Mon 12/28"
+   "why": "no Sunday 1 PM games on Tue 12/29"
   },
   "late": {
-   "day": "2026-12-28",
+   "day": "2026-12-29",
    "state": "no-games",
-   "why": "no Sunday 4 PM games on Mon 12/28"
+   "why": "no Sunday 4 PM games on Tue 12/29"
   },
   "night": {
-   "day": "2026-12-28",
-   "state": "waiting",
-   "why": "locks from Mon 12/28 9 AM ET"
+   "day": "2026-12-29",
+   "state": "no-games",
+   "why": "no night games on Tue 12/29"
   }
  },
  "sunday_email": {
-  "day": "2026-12-27",
-  "state": "done"
+  "state": "none"
  },
  "sunday_results": {
   "day": "2026-12-27",
-  "state": "waiting",
-  "why": "1 of 3 slates graded"
+  "state": "done",
+  "new": true,
+  "record": "6-4"
  },
  "night_update": {
-  "day": "2026-12-27",
-  "state": "waiting",
-  "why": "reads inactives from 7 PM ET"
+  "state": "none"
  },
  "credits": {
   "remaining": 270,
