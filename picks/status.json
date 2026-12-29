@@ -1,21 +1,23 @@
 {
- "checked": "2026-12-29T02:59:19.629507+00:00",
- "today": "2026-12-28",
+ "checked": "2026-12-29T17:27:46.270447+00:00",
+ "today": "2026-12-29",
  "odds_key": true,
  "lock": {
-  "day": "2026-12-28",
-  "state": "locked",
-  "why": "already locked"
+  "day": "2026-12-29",
+  "state": "no-games",
+  "why": "no night games on Tue 12/29"
  },
  "recap": {
   "week": 16,
-  "state": "pending",
-  "why": "nflverse hasn't published every game's player stats yet"
+  "state": "done",
+  "new": true,
+  "record": "8-8 (-0.7u)"
  },
  "results": {
   "day": "2026-12-28",
-  "state": "pending",
-  "why": "nflverse hasn't published the box score yet"
+  "state": "done",
+  "new": true,
+  "record": "1-1 (-0.1u)"
  },
  "sunday": {
   "early": {
@@ -24,9 +26,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "state": "no-games",
-    "why": "no Sunday 1 PM games on Mon 12/28"
+    "why": "no Sunday 1 PM games on Tue 12/29"
    },
    "quick": {
     "state": "skipped"
@@ -38,9 +40,9 @@
     "state": "done"
    },
    "lock": {
-    "day": "2026-12-28",
+    "day": "2026-12-29",
     "state": "no-games",
-    "why": "no Sunday 4 PM games on Mon 12/28"
+    "why": "no Sunday 4 PM games on Tue 12/29"
    },
    "quick": {
     "state": "skipped"
@@ -48,21 +50,21 @@
   }
  },
  "tomorrow": {
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "early": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "state": "no-games",
-   "why": "no Sunday 1 PM games on Tue 12/29"
+   "why": "no Sunday 1 PM games on Wed 12/30"
   },
   "late": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "state": "no-games",
-   "why": "no Sunday 4 PM games on Tue 12/29"
+   "why": "no Sunday 4 PM games on Wed 12/30"
   },
   "night": {
-   "day": "2026-12-29",
+   "day": "2026-12-30",
    "state": "no-games",
-   "why": "no night games on Tue 12/29"
+   "why": "no night games on Wed 12/30"
   }
  },
  "sunday_email": {

@@ -1,0 +1,127 @@
+{
+ "week": 16,
+ "season": 2026,
+ "test": false,
+ "graded_at": "2026-12-29T17:27:46.270447+00:00",
+ "record": {
+  "w": 8,
+  "l": 8,
+  "p": 0,
+  "v": 0,
+  "profit": -0.728
+ },
+ "season_record": {
+  "w": 28,
+  "l": 23,
+  "p": 0,
+  "v": 0,
+  "profit": 2.361
+ },
+ "results": [
+  {
+   "id": "2026_16_HOU_PHI-00-0036912-rec",
+   "status": "win",
+   "actual": 3,
+   "profit": 0.909
+  },
+  {
+   "id": "2026_16_HOU_PHI-00-0040867-rec",
+   "status": "loss",
+   "actual": 4,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_LA_SEA-00-0037840-rush_yds",
+   "status": "loss",
+   "actual": 14,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_LA_SEA-00-0033908-rec",
+   "status": "win",
+   "actual": 1,
+   "profit": 0.909
+  },
+  {
+   "id": "2026_16_BUF_DEN-00-0038933-rec_yds",
+   "status": "loss",
+   "actual": 51,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_BUF_DEN-00-0040730-rec_yds",
+   "status": "loss",
+   "actual": 49,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_GB_CHI-00-0040236-rush_yds",
+   "status": "loss",
+   "actual": 54,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_GB_CHI-00-0040667-rec",
+   "status": "win",
+   "actual": 4,
+   "profit": 0.909
+  },
+  {
+   "id": "2026_16_CIN_IND-00-0036223-rec_yds",
+   "status": "win",
+   "actual": 3,
+   "profit": 0.909
+  },
+  {
+   "id": "2026_16_WAS_MIN-00-0040242-rush_yds",
+   "status": "loss",
+   "actual": 128,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_CIN_IND-00-0032951-rec",
+   "status": "win",
+   "actual": 2,
+   "profit": 0.909
+  },
+  {
+   "id": "2026_16_WAS_MIN-00-0036322-rec",
+   "status": "win",
+   "actual": 6,
+   "profit": 0.909
+  },
+  {
+   "id": "2026_16_JAX_DAL-00-0041100-rec_yds",
+   "status": "loss",
+   "actual": 0,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_JAX_DAL-00-0036358-rec",
+   "status": "win",
+   "actual": 4,
+   "profit": 0.909
+  },
+  {
+   "id": "2026_16_NYG_DET-00-0037240-rec",
+   "status": "loss",
+   "actual": 6,
+   "profit": -1
+  },
+  {
+   "id": "2026_16_NYG_DET-00-0039065-rec",
+   "status": "win",
+   "actual": 3,
+   "profit": 0.909
+  }
+ ],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football \u00b7 \u274c Week 16 night games: 8-8 (-0.7u).\n\n\u2705 DeVonta Smith U 5.5 catches (3)\n\u274c Makai Lemon U 3.5 catches (4)\n\u274c Kyren Williams O 20.5 rush yds (14)\n\u2705 Cooper Kupp U 2.5 catches (1)\n\u274c Dalton Kincaid U 41.5 rec yds (51)\n\u274c RJ Harvey U 34.5 rec yds (49)\n\u274c Kyle Monangai U 47.5 rush yds (54)\n\u2705 Matthew Golden U 5.5 catches (4)\n\u2705 Jonathan Taylor U 25.5 rec yds (3)\n\u274c Jacory Croskey-Merritt U 49.5 rush yds (128)\n\u2705 Laquon Treadwell U 2.5 catches (2)\n\u2705 Justin Jefferson U 7.5 catches (6)\n\u274c Josh Cameron O 15.5 rec yds (0)\n\u2705 CeeDee Lamb U 7.5 catches (4)\n\u274c Jameson Williams U 4.5 catches (6)\n\u2705 Sam LaPorta U 4.5 catches (3)\n\nSeason: 28-23 (+2.4u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": []
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 Week 16 recap \u00b7 8-8 (-0.7u)",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">Week 16 recap \u00b7 8-8 (-0.7u)</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football \u00b7 \u274c Week 16 night games: 8-8 (-0.7u).\n\n\u2705 DeVonta Smith U 5.5 catches (3)\n\u274c Makai Lemon U 3.5 catches (4)\n\u274c Kyren Williams O 20.5 rush yds (14)\n\u2705 Cooper Kupp U 2.5 catches (1)\n\u274c Dalton Kincaid U 41.5 rec yds (51)\n\u274c RJ Harvey U 34.5 rec yds (49)\n\u274c Kyle Monangai U 47.5 rush yds (54)\n\u2705 Matthew Golden U 5.5 catches (4)\n\u2705 Jonathan Taylor U 25.5 rec yds (3)\n\u274c Jacory Croskey-Merritt U 49.5 rush yds (128)\n\u2705 Laquon Treadwell U 2.5 catches (2)\n\u2705 Justin Jefferson U 7.5 catches (6)\n\u274c Josh Cameron O 15.5 rec yds (0)\n\u2705 CeeDee Lamb U 7.5 catches (4)\n\u274c Jameson Williams U 4.5 catches (6)\n\u2705 Sam LaPorta U 4.5 catches (3)\n\nSeason: 28-23 (+2.4u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Graded from nflverse box scores. A player who didn&#x27;t play is a void, like the sportsbooks do it.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football \u00b7 \u274c Week 16 night games: 8-8 (-0.7u).\n\n\u2705 DeVonta Smith U 5.5 catches (3)\n\u274c Makai Lemon U 3.5 catches (4)\n\u274c Kyren Williams O 20.5 rush yds (14)\n\u2705 Cooper Kupp U 2.5 catches (1)\n\u274c Dalton Kincaid U 41.5 rec yds (51)\n\u274c RJ Harvey U 34.5 rec yds (49)\n\u274c Kyle Monangai U 47.5 rush yds (54)\n\u2705 Matthew Golden U 5.5 catches (4)\n\u2705 Jonathan Taylor U 25.5 rec yds (3)\n\u274c Jacory Croskey-Merritt U 49.5 rush yds (128)\n\u2705 Laquon Treadwell U 2.5 catches (2)\n\u2705 Justin Jefferson U 7.5 catches (6)\n\u274c Josh Cameron O 15.5 rec yds (0)\n\u2705 CeeDee Lamb U 7.5 catches (4)\n\u274c Jameson Williams U 4.5 catches (6)\n\u2705 Sam LaPorta U 4.5 catches (3)\n\nSeason: 28-23 (+2.4u)\nEvery pick posted before kickoff, wins and losses.\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nNote: Graded from nflverse box scores. A player who didn't play is a void, like the sportsbooks do it."
+ }
+}
