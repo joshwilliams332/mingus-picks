@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31T23:48:34.406363+00:00",
+ "checked": "2027-01-01T01:25:20.949002+00:00",
  "today": "2026-12-31",
  "odds_key": true,
  "lock": {
@@ -14,8 +14,8 @@
  },
  "results": {
   "day": "2026-12-31",
-  "state": "waiting",
-  "why": "tonight's games haven't been played"
+  "state": "pending",
+  "why": "nflverse hasn't published the box score yet"
  },
  "sunday": {
   "early": {
