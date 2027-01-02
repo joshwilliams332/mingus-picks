@@ -1,0 +1,185 @@
+{
+ "date": "2027-01-02",
+ "season": 2026,
+ "week": 17,
+ "test": false,
+ "slate": "night",
+ "games": [
+  "2026_17_WAS_JAX",
+  "2026_17_KC_LAC"
+ ],
+ "locked_at": "2027-01-02T16:29:01.656421+00:00",
+ "settings": {
+  "per_game": 2,
+  "model_weight": 0.3,
+  "max_gap": 0.2,
+  "min_prob": 0.54,
+  "min_edge": 0.03,
+  "min_games": 4,
+  "price_range": [
+   -200,
+   180
+  ],
+  "skip_status": [
+   "Out",
+   "Doubtful",
+   "Questionable",
+   "DNP"
+  ],
+  "min_volume": {
+   "att": 20,
+   "car": 8,
+   "tgt": 3.5
+  },
+  "min_books": 2
+ },
+ "picks": [
+  {
+   "id": "2026_17_KC_LAC-00-0039915-rec",
+   "gid": "2026_17_KC_LAC",
+   "week": 17,
+   "pid": "00-0039915",
+   "name": "Ladd McConkey",
+   "team": "LAC",
+   "opp": "KC",
+   "pos": "WR",
+   "stat": "rec",
+   "side": "u",
+   "line": 4.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 4.0,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -120,
+   "prob": 0.558,
+   "model": 0.694,
+   "market": 0.5,
+   "edge": 0.065,
+   "kickoff": "2027-01-02T20:00:00-05:00",
+   "why": "Our model's typical game for him: 3.2 vs the 4.5 line (69% for the under), KC allows the 2nd fewest catches to WRs.",
+   "deep": [
+    "Ladd McConkey U 4.5 catches \u00b7 DraftKings line; worth it at -120 or better",
+    "Projection 4 = half Sleeper (4.1), half our model (3.9), less 3%; season 3.7, last 3 4.7 per game.",
+    "Volume: 5.9 targets/game \u2192 5.5 after KC defense \u00d70.98, LAC implied 18.2 \u00d70.96, game script (underdog 7) \u00d71.00.",
+    "Efficiency: 67% catch rate (steadied toward the league) \u00d7 KC allows \u00d70.99 \u2192 66%.",
+    "Chance: ours 69%, DraftKings' line taken as 50/50, blended 56%; clears our bar at -120 or better."
+   ],
+   "potd": true
+  },
+  {
+   "id": "2026_17_WAS_JAX-00-0037809-rec",
+   "gid": "2026_17_WAS_JAX",
+   "week": 17,
+   "pid": "00-0037809",
+   "name": "Chig Okonkwo",
+   "team": "WAS",
+   "opp": "JAX",
+   "pos": "TE",
+   "stat": "rec",
+   "side": "u",
+   "line": 3.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 3.2,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -115,
+   "prob": 0.554,
+   "model": 0.68,
+   "market": 0.5,
+   "edge": 0.058,
+   "kickoff": "2027-01-02T16:30:00-05:00",
+   "why": "Our model's typical game for him: 2.6 vs the 3.5 line (68% for the under), JAX allows the 7th fewest catches to TEs; stayed under 3.5 in 4 of his last 5.",
+   "deep": [
+    "Chig Okonkwo U 3.5 catches \u00b7 DraftKings line; worth it at -115 or better",
+    "Projection 3.2 = half Sleeper (3.2), half our model (3.2), less 3%; season 3.3, last 3 2 per game.",
+    "Volume: 4.9 targets/game (incl. Treylon Burks out: his share \u00d71.11) \u2192 4.6 after JAX defense \u00d70.98, WAS implied 18.5 \u00d70.96, game script (underdog 6.5) \u00d71.00.",
+    "Efficiency: 67% catch rate (steadied toward the league) \u00d7 JAX allows \u00d70.99 \u2192 66%.",
+    "Chance: ours 68%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better."
+   ]
+  },
+  {
+   "id": "2026_17_WAS_JAX-00-0038606-rec_yds",
+   "gid": "2026_17_WAS_JAX",
+   "week": 17,
+   "pid": "00-0038606",
+   "name": "Parker Washington",
+   "team": "JAX",
+   "opp": "WAS",
+   "pos": "WR",
+   "stat": "rec_yds",
+   "side": "u",
+   "line": 73.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 69.2,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -115,
+   "prob": 0.554,
+   "model": 0.678,
+   "market": 0.5,
+   "edge": 0.057,
+   "kickoff": "2027-01-02T16:30:00-05:00",
+   "why": "Our model's typical game for him: 51.5 vs the 73.5 line (68% for the under), stayed under 73.5 in 3 of his last 5.",
+   "deep": [
+    "Parker Washington U 73.5 rec yds \u00b7 DraftKings line (opened 71.5); worth it at -115 or better",
+    "Projection 69.2 = half Sleeper (67.3), half our model (71.1), less 3%; season 65.4, last 3 46.7 per game.",
+    "Volume: 8.4 targets/game (incl. Brian Thomas Jr. out: his share \u00d71.11) \u2192 8.8 after WAS defense \u00d71.02, JAX implied 25 \u00d71.03, game script (favored 6.5) \u00d71.00.",
+    "Efficiency: 7.6 yds/target (steadied toward the league) \u00d7 WAS allows \u00d70.99 \u2192 7.6.",
+    "Chance: ours 68%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better."
+   ]
+  },
+  {
+   "id": "2026_17_KC_LAC-00-0038544-rec_yds",
+   "gid": "2026_17_KC_LAC",
+   "week": 17,
+   "pid": "00-0038544",
+   "name": "Quentin Johnston",
+   "team": "LAC",
+   "opp": "KC",
+   "pos": "WR",
+   "stat": "rec_yds",
+   "side": "u",
+   "line": 43.5,
+   "price": -110,
+   "book": "DraftKings",
+   "books": 1,
+   "proj": 43.0,
+   "source": "Sleeper + Mingus model",
+   "priced": false,
+   "play_to": -115,
+   "prob": 0.548,
+   "model": 0.661,
+   "market": 0.5,
+   "edge": 0.047,
+   "kickoff": "2027-01-02T20:00:00-05:00",
+   "why": "Our model's typical game for him: 31.1 vs the 43.5 line (66% for the under), KC allows the 2nd fewest rec yds to WRs; stayed under 43.5 in 3 of his last 5.",
+   "deep": [
+    "Quentin Johnston U 43.5 rec yds \u00b7 DraftKings line (opened 45.5); worth it at -115 or better",
+    "Projection 43 = half Sleeper (41.8), half our model (44.1), less 3%; season 39.1, last 3 77.3 per game.",
+    "Volume: 5.3 targets/game \u2192 5 after KC defense \u00d70.98, LAC implied 18.2 \u00d70.96, game script (underdog 7) \u00d71.00.",
+    "Efficiency: 8.5 yds/target (steadied toward the league) \u00d7 KC allows \u00d70.98 \u2192 8.3.",
+    "Chance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better."
+   ]
+  }
+ ],
+ "post": {
+  "main": "\ud83c\udfc8 Mingus Football best bets \u00b7 Saturday \u00b7 WAS @ JAX \u00b7 KC @ LAC\n\nOur top 4:\n\n\u2b50 Ladd McConkey U 4.5 catches\nChig Okonkwo U 3.5 catches\nParker Washington U 73.5 rec yds\nQuentin Johnston U 43.5 rec yds\n\u2b50 = Play of the Day\n\nSeason: 30-23 (+4.2u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER",
+  "replies": [
+   "Ladd McConkey U 4.5 catches: Our model's typical game for him: 3.2 vs the 4.5 line (69% for the under), KC allows the 2nd fewest catches to WRs.",
+   "Chig Okonkwo U 3.5 catches: Our model's typical game for him: 2.6 vs the 3.5 line (68% for the under), JAX allows the 7th fewest catches to TEs; stayed under 3.5 in 4 of his last 5.",
+   "Parker Washington U 73.5 rec yds: Our model's typical game for him: 51.5 vs the 73.5 line (68% for the under), stayed under 73.5 in 3 of his last 5.",
+   "Quentin Johnston U 43.5 rec yds: Our model's typical game for him: 31.1 vs the 43.5 line (66% for the under), KC allows the 2nd fewest rec yds to WRs; stayed under 43.5 in 3 of his last 5."
+  ]
+ },
+ "email": {
+  "subject": "\ud83c\udfc8 Saturday picks \u00b7 Sat 1/2 \u00b7 4 picks",
+  "html": "<div style=\"font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;color:#111;max-width:620px\"><h2 style=\"margin:0 0 4px\">Saturday picks \u00b7 Sat 1/2 \u00b7 4 picks</h2><h3 style=\"margin:12px 0 6px\">Picks</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">\ud83c\udfc8 Mingus Football best bets \u00b7 Saturday \u00b7 WAS @ JAX \u00b7 KC @ LAC\n\nOur top 4:\n\n\u2b50 Ladd McConkey U 4.5 catches\nChig Okonkwo U 3.5 catches\nParker Washington U 73.5 rec yds\nQuentin Johnston U 43.5 rec yds\n\u2b50 = Play of the Day\n\nSeason: 30-23 (+4.2u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER</pre><h3 style=\"margin:0 0 6px\">Why</h3><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Ladd McConkey U 4.5 catches: Our model&#x27;s typical game for him: 3.2 vs the 4.5 line (69% for the under), KC allows the 2nd fewest catches to WRs.</pre><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Chig Okonkwo U 3.5 catches: Our model&#x27;s typical game for him: 2.6 vs the 3.5 line (68% for the under), JAX allows the 7th fewest catches to TEs; stayed under 3.5 in 4 of his last 5.</pre><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Parker Washington U 73.5 rec yds: Our model&#x27;s typical game for him: 51.5 vs the 73.5 line (68% for the under), stayed under 73.5 in 3 of his last 5.</pre><pre style=\"white-space:pre-wrap;font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;background:#f4f5f7;border:1px solid #dde0e5;border-radius:10px;padding:12px 14px;margin:0 0 12px\">Quentin Johnston U 43.5 rec yds: Our model&#x27;s typical game for him: 31.1 vs the 43.5 line (66% for the under), KC allows the 2nd fewest rec yds to WRs; stayed under 43.5 in 3 of his last 5.</pre><h3 style=\"margin:16px 0 6px\">Deep dive</h3><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Ladd McConkey U 4.5 catches \u00b7 DraftKings line; worth it at -120 or better</b><div style=\"margin-top:4px;color:#333\">Projection 4 = half Sleeper (4.1), half our model (3.9), less 3%; season 3.7, last 3 4.7 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 5.9 targets/game \u2192 5.5 after KC defense \u00d70.98, LAC implied 18.2 \u00d70.96, game script (underdog 7) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 67% catch rate (steadied toward the league) \u00d7 KC allows \u00d70.99 \u2192 66%.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 69%, DraftKings&#x27; line taken as 50/50, blended 56%; clears our bar at -120 or better.</div></div><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Chig Okonkwo U 3.5 catches \u00b7 DraftKings line; worth it at -115 or better</b><div style=\"margin-top:4px;color:#333\">Projection 3.2 = half Sleeper (3.2), half our model (3.2), less 3%; season 3.3, last 3 2 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 4.9 targets/game (incl. Treylon Burks out: his share \u00d71.11) \u2192 4.6 after JAX defense \u00d70.98, WAS implied 18.5 \u00d70.96, game script (underdog 6.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 67% catch rate (steadied toward the league) \u00d7 JAX allows \u00d70.99 \u2192 66%.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 68%, DraftKings&#x27; line taken as 50/50, blended 55%; clears our bar at -115 or better.</div></div><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Parker Washington U 73.5 rec yds \u00b7 DraftKings line (opened 71.5); worth it at -115 or better</b><div style=\"margin-top:4px;color:#333\">Projection 69.2 = half Sleeper (67.3), half our model (71.1), less 3%; season 65.4, last 3 46.7 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 8.4 targets/game (incl. Brian Thomas Jr. out: his share \u00d71.11) \u2192 8.8 after WAS defense \u00d71.02, JAX implied 25 \u00d71.03, game script (favored 6.5) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 7.6 yds/target (steadied toward the league) \u00d7 WAS allows \u00d70.99 \u2192 7.6.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 68%, DraftKings&#x27; line taken as 50/50, blended 55%; clears our bar at -115 or better.</div></div><div style=\"border:1px solid #dde0e5;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-size:14px\"><b>Quentin Johnston U 43.5 rec yds \u00b7 DraftKings line (opened 45.5); worth it at -115 or better</b><div style=\"margin-top:4px;color:#333\">Projection 43 = half Sleeper (41.8), half our model (44.1), less 3%; season 39.1, last 3 77.3 per game.</div><div style=\"margin-top:4px;color:#333\">Volume: 5.3 targets/game \u2192 5 after KC defense \u00d70.98, LAC implied 18.2 \u00d70.96, game script (underdog 7) \u00d71.00.</div><div style=\"margin-top:4px;color:#333\">Efficiency: 8.5 yds/target (steadied toward the league) \u00d7 KC allows \u00d70.98 \u2192 8.3.</div><div style=\"margin-top:4px;color:#333\">Chance: ours 66%, DraftKings&#x27; line taken as 50/50, blended 55%; clears our bar at -115 or better.</div></div><h3 style=\"margin:16px 0 6px\">Notes</h3><ul style=\"color:#444;padding-left:18px;margin:0\"><li>Locked about 5 hours before kickoff, before inactives come out (90 minutes before kickoff). Locked picks don&#x27;t change: a pick whose player ends up inactive is graded as a void.</li><li>Locked 11:29 AM ET from DraftKings&#x27; lines (62 sides across 2 game(s)) in ESPN&#x27;s free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (&quot;to -115&quot; = take it at -115 or better); lines may have moved since.</li><li>Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can&#x27;t see). The record counts each pick at -110.</li><li>Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper&#x27;s when the site has it. The deep dive shows each piece.</li><li>Anyone listed questionable, doubtful, out or DNP was skipped. If a pick&#x27;s player is inactive, it&#x27;s graded as a void.</li><li>This football model has no backtest against real lines yet; the public record is the test.</li></ul><p style=\"color:#888;font-size:13px;margin-top:18px\">From Mingus Football's picks job. <a href=\"https://joshwilliams332.github.io/mingus/games.html\">This week's games</a></p></div>",
+  "text": "\ud83c\udfc8 Mingus Football best bets \u00b7 Saturday \u00b7 WAS @ JAX \u00b7 KC @ LAC\n\nOur top 4:\n\n\u2b50 Ladd McConkey U 4.5 catches\nChig Okonkwo U 3.5 catches\nParker Washington U 73.5 rec yds\nQuentin Johnston U 43.5 rec yds\n\u2b50 = Play of the Day\n\nSeason: 30-23 (+4.2u)\n\nFor entertainment. 21+ \u00b7 Gamble responsibly \u00b7 1-800-GAMBLER\n\nLadd McConkey U 4.5 catches: Our model's typical game for him: 3.2 vs the 4.5 line (69% for the under), KC allows the 2nd fewest catches to WRs.\n\nChig Okonkwo U 3.5 catches: Our model's typical game for him: 2.6 vs the 3.5 line (68% for the under), JAX allows the 7th fewest catches to TEs; stayed under 3.5 in 4 of his last 5.\n\nParker Washington U 73.5 rec yds: Our model's typical game for him: 51.5 vs the 73.5 line (68% for the under), stayed under 73.5 in 3 of his last 5.\n\nQuentin Johnston U 43.5 rec yds: Our model's typical game for him: 31.1 vs the 43.5 line (66% for the under), KC allows the 2nd fewest rec yds to WRs; stayed under 43.5 in 3 of his last 5.\n\nDeep dive:\nLadd McConkey U 4.5 catches \u00b7 DraftKings line; worth it at -120 or better\nProjection 4 = half Sleeper (4.1), half our model (3.9), less 3%; season 3.7, last 3 4.7 per game.\nVolume: 5.9 targets/game \u2192 5.5 after KC defense \u00d70.98, LAC implied 18.2 \u00d70.96, game script (underdog 7) \u00d71.00.\nEfficiency: 67% catch rate (steadied toward the league) \u00d7 KC allows \u00d70.99 \u2192 66%.\nChance: ours 69%, DraftKings' line taken as 50/50, blended 56%; clears our bar at -120 or better.\n\nChig Okonkwo U 3.5 catches \u00b7 DraftKings line; worth it at -115 or better\nProjection 3.2 = half Sleeper (3.2), half our model (3.2), less 3%; season 3.3, last 3 2 per game.\nVolume: 4.9 targets/game (incl. Treylon Burks out: his share \u00d71.11) \u2192 4.6 after JAX defense \u00d70.98, WAS implied 18.5 \u00d70.96, game script (underdog 6.5) \u00d71.00.\nEfficiency: 67% catch rate (steadied toward the league) \u00d7 JAX allows \u00d70.99 \u2192 66%.\nChance: ours 68%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better.\n\nParker Washington U 73.5 rec yds \u00b7 DraftKings line (opened 71.5); worth it at -115 or better\nProjection 69.2 = half Sleeper (67.3), half our model (71.1), less 3%; season 65.4, last 3 46.7 per game.\nVolume: 8.4 targets/game (incl. Brian Thomas Jr. out: his share \u00d71.11) \u2192 8.8 after WAS defense \u00d71.02, JAX implied 25 \u00d71.03, game script (favored 6.5) \u00d71.00.\nEfficiency: 7.6 yds/target (steadied toward the league) \u00d7 WAS allows \u00d70.99 \u2192 7.6.\nChance: ours 68%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better.\n\nQuentin Johnston U 43.5 rec yds \u00b7 DraftKings line (opened 45.5); worth it at -115 or better\nProjection 43 = half Sleeper (41.8), half our model (44.1), less 3%; season 39.1, last 3 77.3 per game.\nVolume: 5.3 targets/game \u2192 5 after KC defense \u00d70.98, LAC implied 18.2 \u00d70.96, game script (underdog 7) \u00d71.00.\nEfficiency: 8.5 yds/target (steadied toward the league) \u00d7 KC allows \u00d70.98 \u2192 8.3.\nChance: ours 66%, DraftKings' line taken as 50/50, blended 55%; clears our bar at -115 or better.\n\nNote: Locked about 5 hours before kickoff, before inactives come out (90 minutes before kickoff). Locked picks don't change: a pick whose player ends up inactive is graded as a void.\nNote: Locked 11:29 AM ET from DraftKings' lines (62 sides across 2 game(s)) in ESPN's free feed. No prices come with them: check the price in DraftKings. Each pick says the worst price still worth it (\"to -115\" = take it at -115 or better); lines may have moved since.\nNote: Our chance = 30% our projection + 70% the line taken as 50/50 (a book sets its line near even), so a pick needs our model at about 63-70%. Above 70% it was skipped (usually news we can't see). The record counts each pick at -110.\nNote: Projection = our matchup model (opportunities \u00d7 efficiency, adjusted for the defense, the team total, game script and injury openings), averaged with Sleeper's when the site has it. The deep dive shows each piece.\nNote: Anyone listed questionable, doubtful, out or DNP was skipped. If a pick's player is inactive, it's graded as a void.\nNote: This football model has no backtest against real lines yet; the public record is the test."
+ }
+}
